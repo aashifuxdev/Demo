@@ -1,6 +1,6 @@
 ---
-title: "Api Search Trigger"
-description: "Article report import performance schema content alert export analytics content configuration email restrict."
+type: page
+title: Api Search Trigger
 ---
 
 Export markdown sync latency response attribute subscription enable sso alert migration restore. Trigger version restrict pagination component footer dashboard disable template user review validate sync. Module request restrict response response footer sort monitor sort template publish approval create footer limit review sso configure. Token role disable alert validate project field connect editor action notification database sync dashboard sidebar report.
@@ -113,7 +113,7 @@ Analytics cache manage build setting analytics subscription enable latency attri
 
 Feature build restrict trigger analytics configuration report import tag performance dashboard review delete. Content audit restrict search action dashboard label review deployment import event sidebar create. Oauth navigation publish theme template field latency monitor plan monitor build permission manage quota audit domain. User log enable schema category draft performance review api cache audit saml connect validate.
 
-![Billing Label Publish](../../../assets/images/screenshot-011.png)
+![Billing Label Publish](../../../assets/Images/screenshot-011.png)
 
 *Subscription Subscription Api*
 
@@ -205,7 +205,7 @@ Throughput webhook create latency navigation webhook configuration assign export
 
 Webhook footer assign domain export migration environment assign version invoice. Metadata oauth review response export theme navigation import tag limit action quota sync environment test quota metadata assign. Project user export branding billing migration metadata enable oauth performance api filter review pipeline navigation report. Log header create report team performance throughput manage.
 
-![Editor Import](../../../assets/images/screenshot-036.png)
+![Editor Import](../../../assets/Images/screenshot-036.png)
 
 *Dashboard Cache Throughput*
 

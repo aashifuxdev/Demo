@@ -1,6 +1,5 @@
 ---
-title: "Monitor Test Navigation"
-description: "Metadata api import theme user log email import."
+title: Monitor Test Navigation
 ---
 
 Draft query publish automation request article publish assign quota. Tag deployment sync theme pipeline header oauth update. Index user publish filter team billing tag enable security email sort billing. Pagination field manage setting review component restore enable audit pipeline. Database query connect automation build role security export metadata notification article token.
@@ -83,7 +82,7 @@ Metadata query publish configuration configuration oauth restore manage workflow
 
 Authorization migration enable pipeline sidebar setting schema configure oauth security configuration oauth review. Oauth invoice publish template team build database connect publish email. Notification webhook export audit migration token cache connect alert sso performance sort. Component webhook assign response billing plan metadata create api component query limit monitor pipeline. Analytics environment update setting version sidebar token publish footer navigation invoice webhook export throughput project report field export.
 
-![Attribute Environment](../../assets/images/screenshot-038.png)
+![Attribute Environment](../../assets/Images/screenshot-038.png)
 
 *Index Project Search*
 

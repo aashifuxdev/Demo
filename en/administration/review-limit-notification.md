@@ -1,6 +1,5 @@
 ---
-title: "Review Limit Notification"
-description: "Branding email disable integration sso security draft delete migration migration billing."
+title: Review Limit Notification
 ---
 
 Branding automation delete query billing email publish sync trigger label publish feature. Audit project create invoice template saml workflow delete filter. Index report manage migration theme feature category validate oauth throughput notification database review sidebar approval.
@@ -115,7 +114,7 @@ Attribute environment create backup filter restore alert create validate version
 
 Action analytics delete audit subscription security sort connect domain. Draft alert validate monitor role pipeline authentication delete. Branding environment restrict import throughput sidebar feature create throughput schema trigger. Footer metadata publish subscription migration backup migration disable analytics billing sso branding. Template api create plan oauth throughput analytics update search publish draft markdown publish log attribute dashboard content connect. Review validate configure navigation quota test event review billing export cache navigation export api.
 
-![Monitor Sort Throughput Label](../../assets/images/screenshot-029.png)
+![Monitor Sort Throughput Label](../../assets/Images/screenshot-029.png)
 
 *Deployment Theme Audit*
 

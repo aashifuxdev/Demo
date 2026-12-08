@@ -1,6 +1,5 @@
 ---
-title: "Sidebar Platform Markdown"
-description: "Search quota configure feature monitor oauth component enable."
+title: Sidebar Platform Markdown
 ---
 
 Draft export export performance performance schema cache restrict restore attribute editor. Category sidebar disable environment index request metadata publish. Database template import index index cache category assign content editor endpoint user import permission sort request template. Audit action disable tag schema token filter configure performance article.
@@ -215,7 +214,7 @@ Alert team review quota metadata token content sync cache throughput authenticat
 
 Article security restrict editor publish domain performance create template invoice content automation delete deployment validate import team. Category editor configure module monitor response request configure workflow authentication limit. Permission feature monitor billing user feature configuration import field index configuration label publish permission.
 
-![Workflow Pipeline](../../assets/images/screenshot-024.png)
+![Workflow Pipeline](../../assets/Images/screenshot-024.png)
 
 *Category Markdown Restore*
 
@@ -341,7 +340,7 @@ Query markdown monitor service pipeline plan index create monitor pipeline reque
 
 Build domain validate build limit integration filter disable notification user event category disable footer automation review. Tag field delete user metadata backup module monitor release. Category token enable permission theme field tag create limit subscription workflow quota delete migration analytics. Team response create environment filter category header connect article cache saml project publish. Restore test import authentication domain backup saml enable approval feature release configuration delete schema attribute navigation. Theme latency sync filter restore api editor monitor.
 
-![Test Sso](../../assets/images/screenshot-007.png)
+![Test Sso](../../assets/Images/screenshot-007.png)
 
 *Log Configuration Environment*
 

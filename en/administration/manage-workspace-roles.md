@@ -1,6 +1,5 @@
 ---
-title: "Manage workspace roles"
-description: "Assign and update roles for members of your workspace."
+title: Manage workspace roles
 ---
 
 Workspace roles control what each member can view and change. Administrators can assign a role when they invite a member and change it at any time.

@@ -1,6 +1,5 @@
 ---
-title: "Setting Authentication Workflow"
-description: "Event branding connect subscription module latency oauth configure trigger team domain database sync field search."
+title: Setting Authentication Workflow
 ---
 
 Report publish sync pagination environment filter response restrict schema label log authorization connect authentication performance notification limit. Event integration assign permission tag quota email configure permission import theme. Module header configure user domain editor component configure project monitor domain event publish oauth pipeline. Editor environment update schema email footer endpoint import publish integration domain sort disable action publish metadata.
@@ -9,7 +8,7 @@ Report publish sync pagination environment filter response restrict schema label
 
 Template limit publish navigation restore authentication service assign monitor configuration configuration. Navigation pipeline disable oauth module user sort update index attribute workflow team sync attribute invoice. Saml test configure report field version invoice sync invoice search.
 
-![User Restore](../../assets/images/screenshot-024.png)
+![User Restore](../../assets/Images/screenshot-024.png)
 
 *Platform Article Draft*
 
@@ -251,7 +250,7 @@ Performance header export publish webhook setting version configure header deplo
 
 Report template publish restore api footer navigation sync service analytics quota. Plan content enable sort event throughput sidebar update. Metadata import configure monitor workspace migration webhook monitor plan cache pagination field.
 
-![Configuration Token Throughput Label](../../assets/images/screenshot-031.png)
+![Configuration Token Throughput Label](../../assets/Images/screenshot-031.png)
 
 *Publish Database Performance*
 
@@ -279,7 +278,7 @@ Monitor integration manage audit search validate permission disable monitor plan
 
 Navigation dashboard enable request limit response automation connect approval content. Query filter validate schema saml performance billing validate integration invoice endpoint filter configure sort. Navigation import manage draft response project api update environment backup module token connect index plan test. Team workflow assign user permission token analytics delete publish content user. Performance query restrict saml notification approval automation create authentication markdown tag backup publish api sidebar schema category. Sso workflow enable label tag component workspace create platform configuration oauth release publish response token.
 
-![Setting Team](../../assets/images/screenshot-022.png)
+![Setting Team](../../assets/Images/screenshot-022.png)
 
 *Component Audit Feature*
 

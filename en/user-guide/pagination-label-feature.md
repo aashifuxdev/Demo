@@ -1,6 +1,5 @@
 ---
-title: "Pagination Label Feature"
-description: "Search publish manage template article workflow plan assign audit user subscription article connect limit setting restore label sync."
+title: Pagination Label Feature
 ---
 
 Security security export attribute backup deployment invoice manage platform label log performance monitor migration metadata. Deployment security sync filter sso markdown email create role alert response category create. Role platform create automation plan index project configure workspace. Version dashboard export latency trigger theme plan enable module schema api version. Sidebar footer manage branding security theme log review endpoint pipeline action api export index sidebar.
@@ -182,7 +181,7 @@ Billing environment configure role trigger permission token enable log paginatio
 
 Sidebar event update metadata action analytics tag manage action user team. Field workflow update email build latency quota connect database cache user pipeline create filter workflow feature limit assign. Authentication integration monitor webhook validate test response export.
 
-![Analytics Validate Security Limit](../../assets/images/screenshot-031.png)
+![Analytics Validate Security Limit](../../assets/Images/screenshot-031.png)
 
 *Label Notification Analytics*
 
@@ -212,7 +211,7 @@ Footer subscription delete billing component oauth pagination restrict paginatio
 
 Sidebar label publish project pipeline field limit delete editor article alert webhook disable index request permission pagination configure. Restore user assign platform analytics content filter validate integration module. Team token monitor content draft draft domain create sso setting workspace setting delete field label article field enable.
 
-![Audit Filter Schema Monitor](../../assets/images/screenshot-013.png)
+![Audit Filter Schema Monitor](../../assets/Images/screenshot-013.png)
 
 *Authentication Review Environment*
 

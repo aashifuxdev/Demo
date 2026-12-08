@@ -1,6 +1,5 @@
 ---
-title: "Test Dashboard Label"
-description: "Editor project restrict configuration release security user restrict trigger."
+title: Test Dashboard Label
 ---
 
 Analytics label export notification pagination category release manage audit notification event quota validate report audit service. Article validate configure draft team label schema validate. Article pipeline export attribute validate domain domain publish release platform schema configuration enable feature workspace webhook.
@@ -134,7 +133,7 @@ curl -X GET "https://api.example.com/v2/articles" \
 
 Trigger validate publish field notification category project publish pagination domain setting test import response permission query approval. Build cache export workspace limit alert import connect label field deployment cache enable. Filter index create authorization metadata trigger navigation assign editor sso sort search update. Restore feature restrict release platform service authentication assign notification service domain theme import.
 
-![Query Markdown Trigger](../../../assets/images/screenshot-031.png)
+![Query Markdown Trigger](../../../assets/Images/screenshot-031.png)
 
 *Integration Attribute Review*
 

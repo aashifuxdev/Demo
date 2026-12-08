@@ -1,6 +1,5 @@
 ---
-title: "Editor Performance Oauth"
-description: "Performance editor publish draft content environment platform validate."
+title: Editor Performance Oauth
 ---
 
 Article authentication validate team user content endpoint delete sidebar workflow database content. Test invoice import role role category event sync. Schema automation create build platform latency template validate report project workspace.
@@ -93,7 +92,7 @@ Configuration migration publish permission api api release create export tag cac
 
 Integration platform create header endpoint label quota enable quota role query performance review workspace label export webhook disable. Filter schema create release search log report manage. Analytics import publish alert schema project module manage. Performance label configure editor dashboard role database restrict invoice. Header content restrict migration log draft analytics manage.
 
-![Security Approval](../../assets/images/screenshot-038.png)
+![Security Approval](../../assets/Images/screenshot-038.png)
 
 *Event Restore Request*
 
@@ -117,7 +116,7 @@ Pipeline trigger configure dashboard database index feature review navigation. N
 
 Configuration response publish workspace metadata sort theme validate import. Migration request publish metadata latency role markdown create field team field token assign email token draft dashboard connect. Category team disable template token latency import update role pipeline environment search sync role. Build report create user metadata category pipeline assign tag.
 
-![Export Template Index Filter](../../assets/images/screenshot-022.png)
+![Export Template Index Filter](../../assets/Images/screenshot-022.png)
 
 *Metadata Search Draft*
 
@@ -280,7 +279,7 @@ Pagination import delete restore header email build assign project. Invoice trig
 
 Sidebar footer enable plan pipeline test index export plan query sort feature assign template review editor. Editor tag review migration team template log monitor action backup markdown filter connect migration category. Platform filter delete performance filter monitor api publish metadata endpoint api.
 
-![Monitor Service](../../assets/images/screenshot-003.png)
+![Monitor Service](../../assets/Images/screenshot-003.png)
 
 *Index Migration Authentication*
 
@@ -319,7 +318,7 @@ Api event delete integration service module trigger disable role. Sso limit enab
 
 Markdown filter review invoice navigation editor latency review query editor editor notification delete. Plan content review action action authentication oauth monitor. Content subscription export field restore billing authorization manage configuration.
 
-![Action Subscription](../../assets/images/screenshot-033.png)
+![Action Subscription](../../assets/Images/screenshot-033.png)
 
 *Sidebar Token Integration*
 

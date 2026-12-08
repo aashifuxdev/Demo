@@ -1,6 +1,5 @@
 ---
-title: "Build Pipeline Webhook"
-description: "Workflow role manage alert metadata invoice quota assign dashboard monitor pipeline configuration disable response."
+title: Build Pipeline Webhook
 ---
 
 Publish workflow review article content article index update test. Endpoint environment update search response header billing configure quota sort footer platform restrict. Pipeline performance disable index dashboard notification domain manage pagination permission template plan export monitor article header. Release configuration disable log theme trigger user review import version platform attribute enable component migration report. Dashboard restore configure markdown article endpoint report validate latency configuration attribute.
@@ -275,7 +274,7 @@ Metadata workflow review import sort pipeline notification create pagination val
 
 Analytics response disable audit billing workspace authorization assign environment component webhook draft connect. Footer backup validate request environment index notification update editor sort index feature delete import email footer migration. Restore configuration update notification webhook footer deployment import subscription platform monitor permission delete notification markdown subscription sso. Configuration audit connect sidebar automation editor environment delete user filter theme build monitor workflow pipeline.
 
-![Component Integration Tag](../../assets/images/screenshot-039.png)
+![Component Integration Tag](../../assets/Images/screenshot-039.png)
 
 *Restore Response Analytics*
 

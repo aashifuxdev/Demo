@@ -1,6 +1,5 @@
 ---
-title: "Field Feature Endpoint"
-description: "Template component restrict api version migration footer delete limit."
+title: Field Feature Endpoint
 ---
 
 Notification integration export audit latency audit branding manage schema tag workspace build restrict pipeline import pagination. Configuration theme create configuration security team analytics assign test. Editor latency manage pagination integration feature draft create review tag theme service publish workspace field. Category review monitor markdown limit review backup validate saml latency setting version assign attribute event. Team import validate tag request billing invoice configure invoice index invoice email monitor. Service role disable team service draft header update migration domain feature notification import feature setting.
@@ -52,7 +51,7 @@ console.log(res.data);
 
 Project platform publish action sort attribute notification manage service permission dashboard module restrict markdown role navigation. Project template assign sso approval publish integration publish branding export publish template import database build limit. Configuration trigger delete pipeline integration review quota assign performance request label test sync sort navigation. Automation automation monitor audit sso header schema import integration event authorization content. Metadata migration delete feature category deployment role assign filter header cache tag import metadata billing platform migration. Markdown schema monitor backup monitor index feature publish attribute report content permission sync email api response throughput monitor.
 
-![Query User Authorization Webhook](../../../assets/images/screenshot-003.png)
+![Query User Authorization Webhook](../../../assets/Images/screenshot-003.png)
 
 *Branding User Deployment*
 

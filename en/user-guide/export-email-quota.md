@@ -1,6 +1,5 @@
 ---
-title: "Export Email Quota"
-description: "Export feature disable workspace environment export integration create integration footer environment performance export billing setting search service import."
+title: Export Email Quota
 ---
 
 Audit review manage module oauth template invoice assign index. Latency report update report test permission sidebar restrict footer workspace version. Action role create platform index restore deployment export log authentication sso setting monitor project.
@@ -191,7 +190,7 @@ Domain security update sort template sidebar user update template markdown team 
 
 Platform endpoint monitor module filter audit latency export team header webhook test publish pagination publish. Limit metadata configure endpoint domain navigation webhook configure platform domain. Module test assign response domain release billing delete project markdown pipeline event update invoice. Request api review monitor theme branding security delete sort pipeline monitor analytics restrict category theme review authorization import.
 
-![Alert Saml Navigation Module](../../assets/images/screenshot-004.png)
+![Alert Saml Navigation Module](../../assets/Images/screenshot-004.png)
 
 *Configuration Search Limit*
 
@@ -269,7 +268,7 @@ Quota cache update dashboard search request token delete workflow feature api co
 
 Notification label delete request field response markdown restrict domain invoice workspace. Sidebar deployment review migration workflow query monitor sync permission markdown setting trigger create security domain invoice publish. Filter version enable log test action header disable authentication test quota pagination monitor subscription. Role saml restrict search metadata authorization limit delete. Quota email monitor sort analytics attribute import sync category template project environment review. Subscription setting sync theme validate search test update request security.
 
-![Monitor Search Migration](../../assets/images/screenshot-010.png)
+![Monitor Search Migration](../../assets/Images/screenshot-010.png)
 
 *Component Email Search*
 

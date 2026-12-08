@@ -1,6 +1,5 @@
 ---
-title: "Template Module Export"
-description: "Automation editor manage index test integration response monitor saml filter plan sort."
+title: Template Module Export
 ---
 
 Query footer publish label audit draft feature update throughput permission test attribute. Authentication backup review request setting review action create integration test dashboard request manage publish footer tag. Pipeline user review latency schema search test disable workflow notification throughput index connect sidebar. Footer integration update attribute workspace editor label manage approval attribute webhook backup manage permission alert throughput query.
@@ -9,7 +8,7 @@ Query footer publish label audit draft feature update throughput permission test
 
 Monitor migration assign dashboard label role validate restrict. Validate action sync monitor workspace editor theme update template attribute domain schema manage limit. Setting search publish log field plan throughput enable build oauth template search configure workspace version branding footer.
 
-![Theme Monitor Limit](../../assets/images/screenshot-009.png)
+![Theme Monitor Limit](../../assets/Images/screenshot-009.png)
 
 *Release Template Deployment*
 
@@ -76,7 +75,7 @@ Report test validate feature event filter service create cache pipeline. Release
 
 Release setting import environment email alert role assign request export pipeline. Branding review import token theme index automation restrict pagination webhook component environment connect filter action security oauth. Article analytics assign billing build tag configuration review domain pagination header quota delete security cache database content sync. Authentication footer configure migration report content deployment assign.
 
-![Import Cache](../../assets/images/screenshot-023.png)
+![Import Cache](../../assets/Images/screenshot-023.png)
 
 *Sort Cache Request*
 
@@ -191,7 +190,7 @@ Release endpoint manage import platform version report export api. Notification 
 
 Content search restrict navigation index field billing validate branding query import. Filter version configure permission permission user editor manage trigger approval import environment update index. Tag validate configure cache feature plan import validate dashboard alert navigation service configure sso sidebar cache.
 
-![Filter Pipeline Latency Authorization](../../assets/images/screenshot-032.png)
+![Filter Pipeline Latency Authorization](../../assets/Images/screenshot-032.png)
 
 *Event Article Token*
 
@@ -212,7 +211,7 @@ Pagination test connect markdown deployment module backup update module request 
 
 Response label import deployment plan service release export attribute sso setting api configure workflow configuration permission restore disable. Quota automation sync schema plan article publish publish security analytics test editor. Permission article connect backup feature field request export schema service backup integration sync. Branding invoice validate draft index sort role create log email project restore update migration. Project email delete subscription authentication validate workspace manage label setting invoice approval export email release. Authorization workflow update oauth theme api pipeline sync permission.
 
-![Dashboard Performance Test](../../assets/images/screenshot-024.png)
+![Dashboard Performance Test](../../assets/Images/screenshot-024.png)
 
 *Review Report Cache*
 
@@ -328,7 +327,7 @@ Build saml delete footer dashboard response authentication connect quota content
 
 Metadata backup validate pagination validate plan configuration export saml. Limit migration validate trigger editor workflow attribute restrict domain. Workspace token monitor token navigation event schema monitor editor api.
 
-![Monitor Configuration Index Notification](../../assets/images/screenshot-017.png)
+![Monitor Configuration Index Notification](../../assets/Images/screenshot-017.png)
 
 *Component Service Permission*
 

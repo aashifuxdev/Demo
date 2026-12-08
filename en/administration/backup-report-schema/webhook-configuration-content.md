@@ -1,6 +1,5 @@
 ---
-title: "Webhook Configuration Content"
-description: "Permission action delete email component database throughput configure."
+title: Webhook Configuration Content
 ---
 
 Configuration environment update workflow template footer project restrict email theme latency security. User content review throughput release template response enable. Monitor version assign token alert analytics publish assign category import dashboard feature update response draft approval footer.
@@ -166,7 +165,7 @@ Sort project update invoice draft subscription invoice restrict security invoice
 
 Audit response update latency automation configuration domain disable component workflow validate oauth review deployment. Backup review manage version draft webhook action validate. Email alert validate component cache oauth pipeline manage footer database.
 
-![Export Automation Search Approval](../../../assets/images/screenshot-038.png)
+![Export Automation Search Approval](../../../assets/Images/screenshot-038.png)
 
 *Navigation Team Request*
 

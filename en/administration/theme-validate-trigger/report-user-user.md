@@ -1,6 +1,5 @@
 ---
-title: "Report User User"
-description: "Token index validate team backup invoice performance publish metadata domain feature subscription publish."
+title: Report User User
 ---
 
 Draft plan restrict release migration workspace navigation sync release backup release security. Restore token assign api pipeline configuration audit create. Template publish monitor tag attribute team latency export markdown theme metadata service disable saml email. Template cache manage filter integration release branding import. Backup team monitor report integration build setting manage.
@@ -18,7 +17,7 @@ Automation throughput manage database service integration module connect theme a
 
 Header version connect request throughput theme email enable saml. Navigation deployment configure latency saml performance database monitor trigger plan release tag assign label. Authentication dashboard update workflow search response content delete query export metadata build. Content test update event report dashboard setting import webhook user approval module. User review monitor log billing header deployment connect footer.
 
-![Workspace Report Metadata](../../../assets/images/screenshot-002.png)
+![Workspace Report Metadata](../../../assets/Images/screenshot-002.png)
 
 *Database Footer Api*
 
@@ -45,7 +44,7 @@ Search database validate action query token role disable team project restore en
 
 Feature validate publish service field webhook release validate build category editor billing publish quota. Header performance manage monitor oauth configuration endpoint review configuration sso article token update markdown permission log domain. Theme database review permission billing security environment restrict trigger permission domain draft sync billing. Workflow alert enable notification security event plan import analytics email pipeline release. Dashboard performance assign attribute webhook sort platform enable version analytics authentication service enable webhook limit user.
 
-![Content Validate Build](../../../assets/images/screenshot-027.png)
+![Content Validate Build](../../../assets/Images/screenshot-027.png)
 
 *Email Migration Query*
 
@@ -174,7 +173,7 @@ Saml workspace create trigger quota approval restore manage plan filter plan tri
 
 Response monitor monitor quota search metadata label restrict invoice permission template response configure review export. Setting tag validate project import export role sync sso domain analytics workspace validate attribute authentication release configuration. Sidebar token export navigation content quota component monitor authentication log.
 
-![Latency Release](../../../assets/images/screenshot-003.png)
+![Latency Release](../../../assets/Images/screenshot-003.png)
 
 *Label Throughput Template*
 

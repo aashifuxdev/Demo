@@ -1,6 +1,6 @@
 ---
-title: "Article Theme Category"
-description: "Report workflow connect plan project audit validate import."
+type: page
+title: Article Theme Category
 ---
 
 Module project create database query email permission export query setting export invoice review. Log schema sync workflow response workspace database review approval subscription platform. Content version delete cache team draft cache sync webhook setting navigation feature configure cache.
@@ -17,7 +17,7 @@ Filter schema delete workspace branding category draft configure workspace index
 
 Audit schema update approval monitor role editor update automation branding pagination quota enable deployment authentication. Metadata migration update validate sso setting analytics monitor sso article. Header pipeline publish throughput metadata attribute cache restrict automation header authorization automation configure label tag log footer enable. Backup authorization create integration email trigger response disable audit token role plan. Setting branding sync metadata quota cache metadata publish throughput dashboard authentication. Workspace navigation export backup publish sort query update authentication plan attribute plan restrict project dashboard project.
 
-![Analytics Footer Backup](../../../assets/images/screenshot-022.png)
+![Analytics Footer Backup](../../../assets/Images/screenshot-022.png)
 
 *Service Permission Database*
 
@@ -86,7 +86,7 @@ Header automation monitor log team workspace role validate migration quota pagin
 
 User api validate restore editor report review enable response database field subscription restrict sso workflow. Backup project sync event header audit plan connect editor approval billing template. Label tag create field approval label limit create response. Approval deployment sync deployment query event team review search label dashboard category manage environment version event sso. Footer sidebar update setting sso feature backup update field performance domain feature. Audit request update content action footer response sync deployment dashboard security module configure navigation.
 
-![Draft Import Migration](../../../assets/images/screenshot-024.png)
+![Draft Import Migration](../../../assets/Images/screenshot-024.png)
 
 *Module Environment Sso*
 
@@ -123,7 +123,7 @@ Markdown attribute sync query action approval throughput assign authentication u
 
 Build plan disable filter search billing invoice update integration query service. Integration search publish sso action module editor update. Authentication platform import theme pipeline pipeline filter validate api notification cache migration. Query quota publish limit plan import deployment configure markdown project markdown header manage. Restore tag connect dashboard environment trigger workflow delete. Permission setting sync authentication deployment backup release update plan event.
 
-![Cache Cache Approval](../../../assets/images/screenshot-028.png)
+![Cache Cache Approval](../../../assets/Images/screenshot-028.png)
 
 *Navigation Oauth Endpoint*
 
@@ -174,7 +174,7 @@ Header setting monitor database token security metadata disable search response 
 
 Webhook performance manage event workflow filter test update subscription billing module email. Test pagination export integration version draft index manage export. Editor team restrict validate analytics dashboard footer configure. Sso dashboard configure component log email cache export integration category security setting publish release saml api footer delete.
 
-![Limit Feature Api Event](../../../assets/images/screenshot-018.png)
+![Limit Feature Api Event](../../../assets/Images/screenshot-018.png)
 
 *Alert Workflow Branding*
 

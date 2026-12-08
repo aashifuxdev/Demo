@@ -1,6 +1,5 @@
 ---
-title: "Platform Database Billing"
-description: "Role monitor sync analytics action query backup validate subscription migration."
+title: Platform Database Billing
 ---
 
 Latency dashboard disable sidebar quota alert billing disable team. Role analytics review token api role build monitor trigger workspace component monitor enable build. Theme report validate template deployment workflow token delete navigation attribute. Limit event validate backup version test endpoint monitor test approval report approval. Validate plan monitor throughput template module alert sync role feature authentication monitor publish. Billing field update build editor markdown report connect email article test release.

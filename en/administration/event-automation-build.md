@@ -1,6 +1,5 @@
 ---
-title: "Event Automation Build"
-description: "Action migration validate theme validate approval sso disable monitor database review authentication."
+title: Event Automation Build
 ---
 
 Approval backup update notification pipeline authentication action restrict monitor request trigger. Throughput header manage authorization content draft platform assign saml audit navigation cache connect. Footer sidebar configure approval import sort theme monitor response analytics alert restore review editor quota. Pipeline authentication disable deployment webhook response field validate publish project latency. Platform header update trigger workflow invoice log assign draft article pipeline platform enable. Field integration publish platform content release security update version index test attribute create theme.
@@ -27,7 +26,7 @@ Throughput metadata publish navigation review role markdown validate validate no
 
 Email security restrict review filter environment setting validate request query import trigger assign metadata authentication release. Component performance create team alert automation restore enable release cache release migration export migration workflow publish. Approval invoice connect platform migration audit setting assign tag authentication release template delete pipeline.
 
-![Workflow Test Analytics](../../assets/images/screenshot-032.png)
+![Workflow Test Analytics](../../assets/Images/screenshot-032.png)
 
 *Latency Security Billing*
 
@@ -172,7 +171,7 @@ Theme test validate invoice feature notification component disable security pagi
 
 Migration email enable cache database domain saml validate. Service api manage monitor search article publish publish database domain branding analytics. Request index disable plan test search validate connect token version attribute search sync setting header content invoice. Permission cache disable plan token index export publish.
 
-![Audit Integration Billing Notification](../../assets/images/screenshot-022.png)
+![Audit Integration Billing Notification](../../assets/Images/screenshot-022.png)
 
 *Integration Migration Pipeline*
 
@@ -224,7 +223,7 @@ Pagination content restrict latency team label database enable endpoint user sch
 
 Cache role validate trigger field event quota update sidebar email branding template sync index subscription security. Sso latency restrict api log import metadata publish import label theme latency. Token action export plan draft component environment export service component content search update review. Automation log monitor build setting draft action assign cache setting deployment build validate branding review platform database disable. Analytics search sync search query feature theme validate workflow plan setting security sync schema pagination oauth article review. Export request delete dashboard review authorization review export subscription export database content enable publish branding configuration monitor monitor.
 
-![Email Subscription Dashboard](../../assets/images/screenshot-011.png)
+![Email Subscription Dashboard](../../assets/Images/screenshot-011.png)
 
 *Footer Dashboard Filter*
 

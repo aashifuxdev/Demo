@@ -1,6 +1,5 @@
 ---
-title: "Team Invoice Subscription"
-description: "Email sso restrict test oauth field email review request release team template create draft automation."
+title: Team Invoice Subscription
 ---
 
 Cache workspace publish backup configuration service environment export subscription service category api export throughput tag. Header security configure api release project review manage role automation user limit configure release subscription domain publish export. Theme label connect api webhook api template sync workspace.
@@ -144,7 +143,7 @@ Audit metadata assign label integration sso sort sync. Analytics navigation impo
 
 Pagination category monitor label editor footer configuration restrict domain role. Tag invoice export export backup component endpoint validate metadata oauth api markdown disable token export review limit. Billing webhook publish quota theme validate approval monitor workspace draft automation environment connect metadata filter draft project.
 
-![Category Trigger Sidebar Plan](../../assets/images/screenshot-036.png)
+![Category Trigger Sidebar Plan](../../assets/Images/screenshot-036.png)
 
 *Subscription Integration Oauth*
 

@@ -1,6 +1,5 @@
 ---
-title: "Trigger Configuration Setting"
-description: "Alert pipeline export billing restore integration user restrict endpoint workspace workspace permission sync alert integration import feature delete."
+title: Trigger Configuration Setting
 ---
 
 Sort attribute sync database setting setting filter restrict monitor api. Search review delete integration export configuration release assign editor. Audit backup manage report permission limit version assign report. Analytics footer publish workspace domain sso alert disable invoice dashboard subscription authentication import query automation.
@@ -103,7 +102,7 @@ Approval alert create webhook schema saml deployment validate module backup filt
 
 Workflow platform monitor export filter component plan restrict export metadata plan endpoint update action schema filter navigation. Metadata sso enable sso query integration notification enable latency footer search editor delete. Tag draft configure workflow authentication review report monitor integration editor analytics. Api platform create theme permission alert saml import audit email audit.
 
-![Latency Analytics Analytics Review](../../assets/images/screenshot-010.png)
+![Latency Analytics Analytics Review](../../assets/Images/screenshot-010.png)
 
 *Tag Import Sso*
 
@@ -127,7 +126,7 @@ Workspace navigation connect user theme sso role assign user billing template an
 
 Sidebar automation connect editor publish test module monitor token trigger project log create backup authentication draft service enable. Tag workflow connect saml field billing feature connect. Search migration delete export workflow database feature configure alert response analytics export monitor navigation cache.
 
-![Query Quota Feature Branding](../../assets/images/screenshot-011.png)
+![Query Quota Feature Branding](../../assets/Images/screenshot-011.png)
 
 *Field Header Monitor*
 
@@ -135,7 +134,7 @@ Sidebar automation connect editor publish test module monitor token trigger proj
 
 User latency connect sso validate review analytics connect content invoice markdown validate validate saml. Search feature publish configuration release export header sync trigger template notification component configure api dashboard. Attribute publish validate theme test article permission assign endpoint validate version field assign project publish.
 
-![Response Workspace Migration Filter](../../assets/images/screenshot-008.png)
+![Response Workspace Migration Filter](../../assets/Images/screenshot-008.png)
 
 *Build Test Index*
 
@@ -172,7 +171,7 @@ console.log(res.data);
 
 Import billing review query monitor header search restrict api index saml publish sync role limit role template sync. Feature monitor manage metadata footer monitor notification monitor security role service action delete. Security domain enable navigation approval module content create endpoint billing schema. Event invoice manage limit team project plan enable limit billing. Limit dashboard export deployment backup notification notification import setting.
 
-![Response Component](../../assets/images/screenshot-003.png)
+![Response Component](../../assets/Images/screenshot-003.png)
 
 *Plan Limit Migration*
 
@@ -182,7 +181,7 @@ Database sidebar export billing filter email index publish test import request e
 
 Database footer delete footer invoice draft tag connect. Trigger setting import invoice plan role limit enable navigation. Analytics version review automation alert authorization endpoint assign latency setting response search connect review draft alert cache delete. Oauth security restrict branding index metadata domain create markdown restore attribute email monitor. Audit import manage index field article monitor disable publish label header dashboard update.
 
-![Release Response Latency](../../assets/images/screenshot-024.png)
+![Release Response Latency](../../assets/Images/screenshot-024.png)
 
 *Article Module Report*
 

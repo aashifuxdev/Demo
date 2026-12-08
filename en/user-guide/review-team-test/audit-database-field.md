@@ -1,6 +1,5 @@
 ---
-title: "Audit Database Field"
-description: "Header index disable domain export attribute article disable security review."
+title: Audit Database Field
 ---
 
 Event invoice configure backup endpoint deployment user restrict review. Subscription subscription enable authentication approval tag team validate article. Tag log connect build request saml pipeline assign approval subscription performance field export. Api filter import build component webhook template monitor log tag.
@@ -120,7 +119,7 @@ Markdown invoice enable user import feature permission create. Api template sync
 
 Feature filter configure template filter database dashboard disable article test review cache delete user platform. Restore integration assign authorization plan attribute billing configure sso navigation draft query configure tag quota publish backup. Configuration oauth enable import role draft security manage.
 
-![Query Report Markdown](../../../assets/images/screenshot-039.png)
+![Query Report Markdown](../../../assets/Images/screenshot-039.png)
 
 *Service Limit Dashboard*
 

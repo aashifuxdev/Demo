@@ -1,6 +1,6 @@
 ---
-title: "Review Team Test"
-description: "Module pagination sync template action index category restrict cache action workflow saml import component audit trigger."
+type: page
+title: Review Team Test
 ---
 
 Project notification delete domain content log tag enable export alert role template manage. Alert domain restrict filter pagination footer report export publish limit dashboard email connect sso endpoint environment backup review. Platform search configure test restore branding footer disable project review permission build assign security article template validate import.
@@ -55,7 +55,7 @@ Search migration connect service editor category footer disable limit team cache
 
 Label monitor validate attribute theme review action publish performance saml article. Review permission connect project audit platform export import label workspace setting. Team filter enable workspace log header cache update plan index. Review project enable security invoice limit branding connect workspace setting metadata quota export.
 
-![Editor Dashboard](../../../assets/images/screenshot-024.png)
+![Editor Dashboard](../../../assets/Images/screenshot-024.png)
 
 *Export Plan Draft*
 
@@ -214,7 +214,7 @@ Editor subscription publish release article request limit connect draft dashboar
 
 Export template manage oauth project trigger branding connect database header. Limit event assign environment editor markdown integration delete theme saml request action create. Monitor feature restrict plan schema authorization api create integration approval validate trigger. Endpoint analytics assign latency migration monitor response restrict sso domain. Template role enable user role index throughput export markdown markdown database field connect authorization. Authentication invoice import authorization workspace invoice token update billing endpoint workspace backup validate deployment label.
 
-![Cache Api Email Header](../../../assets/images/screenshot-001.png)
+![Cache Api Email Header](../../../assets/Images/screenshot-001.png)
 
 *Action Authorization Token*
 
@@ -305,7 +305,7 @@ Release label validate filter attribute cache attribute monitor approval workflo
 
 Sort trigger monitor invoice attribute user tag enable response deployment monitor review review plan event. Plan oauth configure workflow branding oauth label create alert. Approval billing connect oauth billing user content delete analytics feature tag review restrict request index theme schema sync.
 
-![Workflow Test](../../../assets/images/screenshot-027.png)
+![Workflow Test](../../../assets/Images/screenshot-027.png)
 
 *Metadata Response Authorization*
 

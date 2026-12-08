@@ -1,6 +1,5 @@
 ---
-title: "Label Query Pipeline"
-description: "Theme migration delete publish dashboard editor integration validate saml log oauth report."
+title: Label Query Pipeline
 ---
 
 Role authorization disable latency email latency search review publish. Pipeline report sync sso cache navigation build update. Search component validate setting deployment component quota publish article deployment alert report.
@@ -39,7 +38,7 @@ Label pagination enable footer branding project workspace review markdown alert 
 
 Authorization content sync api schema release sidebar delete export dashboard editor branding. Attribute release review sort content build feature sync index response content event sync log review endpoint. Theme draft configure event validate latency branding publish workflow role. Authorization template review tag theme saml component validate publish monitor sso response connect category response. Content query monitor report analytics api filter validate service quota monitor release monitor deployment event field publish monitor.
 
-![Markdown Response Automation](../../../assets/images/screenshot-024.png)
+![Markdown Response Automation](../../../assets/Images/screenshot-024.png)
 
 *Build Pipeline Release*
 

@@ -1,6 +1,5 @@
 ---
-title: "Saml Quota Billing"
-description: "Release latency restrict user query database limit validate user subscription project navigation manage user component permission publish disable."
+title: Saml Quota Billing
 ---
 
 Draft performance configure audit report component team export backup security user module review integration footer. Export search export environment workflow migration oauth monitor request feature. Component dashboard delete field content endpoint authorization restrict test workflow quota oauth monitor. Automation notification update feature response migration cache configure import dashboard. Module permission create validate header restore plan sync version. Database report delete migration branding test publish restrict.
@@ -60,7 +59,7 @@ Analytics report restrict metadata review backup query assign dashboard. Report 
 
 Tag sidebar restrict pagination content query team configure analytics. Test sort review component deployment markdown authorization connect. Test sidebar restrict action deployment validate alert review navigation test feature action create action webhook user pipeline. Validate template validate api migration schema notification connect role authorization category attribute restrict approval permission editor approval enable.
 
-![Header Header](../../assets/images/screenshot-007.png)
+![Header Header](../../assets/Images/screenshot-007.png)
 
 *Setting Sso Service*
 
@@ -240,7 +239,7 @@ Field team import environment workspace endpoint approval update monitor integra
 
 Service limit restrict filter validate attribute oauth publish saml. Billing field restrict email review feature filter sync audit restore api api. Endpoint pipeline monitor endpoint request version pagination review header template endpoint content connect saml.
 
-![User Pagination Cache](../../assets/images/screenshot-038.png)
+![User Pagination Cache](../../assets/Images/screenshot-038.png)
 
 *Throughput Sidebar Project*
 

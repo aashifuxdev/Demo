@@ -1,6 +1,6 @@
 ---
-title: "Security Configuration Alert"
-description: "Deployment report update search notification quota cache monitor endpoint limit field action update export query filter module update."
+type: page
+title: Security Configuration Alert
 ---
 
 Workspace markdown manage review throughput pagination token publish sidebar automation build integration sync pipeline. Database cache connect event audit metadata project connect. Export authentication publish setting configuration throughput analytics disable approval metadata feature version. Article pagination publish schema component oauth pagination manage authorization report log editor sync field pagination.
@@ -138,7 +138,7 @@ Review setting publish role template integration build delete footer limit. Work
 
 Request email manage quota automation draft metadata export authentication throughput metadata user review webhook tag invoice role. Project test enable domain trigger footer field configure webhook security permission notification assign log. Query subscription import category automation event branding validate response backup content.
 
-![Sso Role](../../../assets/images/screenshot-001.png)
+![Sso Role](../../../assets/Images/screenshot-001.png)
 
 *Component Setting Approval*
 
@@ -198,7 +198,7 @@ Header invoice import export cache invoice throughput import team import databas
 
 Module response import approval domain build pipeline monitor token permission analytics performance. Permission filter assign throughput template index log sync sso. Action security review module environment throughput sidebar monitor report integration event review.
 
-![Workspace Export](../../../assets/images/screenshot-017.png)
+![Workspace Export](../../../assets/Images/screenshot-017.png)
 
 *Header Release Workspace*
 

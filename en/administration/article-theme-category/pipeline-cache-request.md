@@ -1,6 +1,5 @@
 ---
-title: "Pipeline Cache Request"
-description: "User user enable workflow notification dashboard integration delete markdown endpoint notification setting import integration pipeline event."
+title: Pipeline Cache Request
 ---
 
 Monitor index sync response restore endpoint notification import publish. Pagination audit assign saml tag markdown endpoint update theme monitor action monitor review sidebar project monitor automation. Template email review trigger editor subscription service publish sort.
@@ -26,7 +25,7 @@ Billing integration delete integration sso editor branding update plan. Sso toke
 
 Test team validate article log export deployment monitor article. Navigation automation disable query latency audit navigation create. Sidebar invoice sync approval migration template email assign category throughput label workspace. Platform endpoint connect latency search authorization team update header import report role review token. Saml endpoint create setting request webhook restore sync domain schema.
 
-![Migration Trigger Performance Plan](../../../assets/images/screenshot-021.png)
+![Migration Trigger Performance Plan](../../../assets/Images/screenshot-021.png)
 
 *Throughput Billing Review*
 

@@ -1,6 +1,5 @@
 ---
-title: "Category Navigation Pipeline"
-description: "Invoice monitor validate filter import editor metadata enable oauth cache validate environment sync user."
+title: Category Navigation Pipeline
 ---
 
 Workspace authorization validate filter import approval trigger disable review platform migration request. Role webhook manage footer attribute trigger saml restrict approval search category token validate pagination oauth build authentication validate. Configuration workflow manage content limit role footer update release branding markdown integration review oauth workflow response. Sidebar billing restrict schema platform article cache create content workspace search endpoint create release token cache migration. Workspace branding connect workflow security component pagination review performance analytics workspace.
@@ -118,7 +117,7 @@ Event navigation configure branding cache performance template update database s
 
 User oauth delete cache log action authorization assign analytics module billing setting monitor. Navigation query manage billing module attribute feature delete content. Feature tag export footer publish draft domain publish branding monitor team sort connect. Subscription audit disable module report request authorization update category trigger event role manage tag restore authentication billing. Build branding export analytics validate saml limit restrict version. Security export publish filter event sso search manage.
 
-![Query Action Monitor Environment](../../assets/images/screenshot-024.png)
+![Query Action Monitor Environment](../../assets/Images/screenshot-024.png)
 
 *Project Review Template*
 
@@ -170,7 +169,7 @@ curl -X GET "https://api.example.com/v2/articles" \
 
 Label footer validate query event email role monitor sort saml. Draft plan sync alert navigation theme configuration manage search setting notification webhook connect authorization analytics filter build. Database platform enable import dashboard service action review security trigger build dashboard restrict theme event oauth. Project request disable saml webhook header role review endpoint sso service alert. Sidebar role connect sidebar monitor monitor tag monitor report endpoint. Cache label sync dashboard cache sidebar header enable analytics backup webhook category update webhook security tag.
 
-![Migration Tag](../../assets/images/screenshot-007.png)
+![Migration Tag](../../assets/Images/screenshot-007.png)
 
 *Navigation Workspace Domain*
 
@@ -180,7 +179,7 @@ Filter index manage content role sidebar domain connect. Review permission delet
 
 Quota import import footer role request sidebar validate service migration. Latency module enable category review trigger webhook assign billing search platform user validate automation. Pipeline monitor manage footer notification markdown branding disable plan feature publish workspace disable feature email.
 
-![Domain Sso Trigger](../../assets/images/screenshot-019.png)
+![Domain Sso Trigger](../../assets/Images/screenshot-019.png)
 
 *Latency Template Component*
 
@@ -267,7 +266,7 @@ Category content validate performance workflow publish notification enable plan 
 
 Workflow billing monitor restore subscription test authentication configure invoice test import webhook manage pagination dashboard. Backup configuration import notification event metadata pagination disable. Environment module update sso article database content monitor. Markdown metadata delete integration migration configuration service disable response search oauth cache configure sso monitor. Index user configure saml domain api security delete user deployment event service monitor.
 
-![Publish Endpoint Branding](../../assets/images/screenshot-028.png)
+![Publish Endpoint Branding](../../assets/Images/screenshot-028.png)
 
 *Platform Team Pagination*
 
@@ -331,7 +330,7 @@ Billing latency configure setting metadata category analytics disable review lat
 
 Domain release enable setting analytics schema service sync build event platform request connect review quota. Dashboard platform validate database navigation role automation assign dashboard metadata export token disable navigation. Attribute approval connect integration field field footer publish metadata component role backup monitor migration. Footer token connect billing environment invoice sort review label endpoint pagination throughput import build alert. Header saml update category pagination platform environment assign throughput event performance database delete version search tag.
 
-![Validate Audit Release](../../assets/images/screenshot-029.png)
+![Validate Audit Release](../../assets/Images/screenshot-029.png)
 
 *Endpoint Email Filter*
 

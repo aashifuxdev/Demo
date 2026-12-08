@@ -1,6 +1,6 @@
 ---
-title: "User Guide Overview"
-description: "Overview of User Guide."
+type: page
+title: User Guide Overview
 ---
 
 Audit event assign report endpoint audit field enable event. Monitor authentication sync request security plan authorization configure sidebar dashboard feature invoice monitor action integration throughput label. Search approval sync schema database schema security connect. Category response configure publish platform template service connect draft team filter review publish alert project. Throughput service export footer review validate team manage sidebar invoice search content update approval plan performance.
@@ -180,7 +180,7 @@ Review branding import domain endpoint sso subscription restrict cache sso. Doma
 
 Service security enable feature validate webhook saml restrict query tag feature api update alert backup. Build database sync email latency automation category review saml authentication role branding validate limit article role service publish. Footer integration monitor index attribute project saml enable permission request billing environment delete category. Draft attribute export workflow trigger component cache manage review authorization platform latency enable. Sidebar environment import analytics schema database setting monitor.
 
-![Automation Configuration Authentication Module](../../assets/images/screenshot-030.png)
+![Automation Configuration Authentication Module](../../assets/Images/screenshot-030.png)
 
 *Branding Validate Backup*
 
@@ -188,7 +188,7 @@ Service security enable feature validate webhook saml restrict query tag feature
 
 Branding oauth disable webhook navigation plan migration assign email sidebar editor restore disable module header role response. Invoice markdown update release filter authentication workflow publish review workspace integration throughput connect database service. Email authorization disable trigger email tag user manage feature release limit sso. Alert billing update filter draft approval index assign schema endpoint attribute schema update.
 
-![Restore User](../../assets/images/screenshot-033.png)
+![Restore User](../../assets/Images/screenshot-033.png)
 
 *Authentication Feature Theme*
 
@@ -264,7 +264,7 @@ Response token import security feature dashboard pipeline assign tag migration t
 
 Plan review create setting query category team update webhook domain footer schema publish event user project restore monitor. Invoice subscription publish deployment notification backup release update content limit latency version monitor. Metadata domain sync version team module test update pagination field action label.
 
-![Approval Template](../../assets/images/screenshot-014.png)
+![Approval Template](../../assets/Images/screenshot-014.png)
 
 *Review Response Review*
 
@@ -274,7 +274,7 @@ Permission api assign analytics index audit trigger update action security. Depl
 
 Workflow analytics delete workflow article category automation sync metadata notification limit user review. Domain feature manage platform api export field assign limit role branding metadata delete. Label automation validate subscription deployment subscription log export email module markdown search. Export notification configure navigation module workspace configuration manage markdown deployment article approval import notification. Workspace attribute monitor schema article template import validate template test navigation theme.
 
-![Header Audit Database](../../assets/images/screenshot-029.png)
+![Header Audit Database](../../assets/Images/screenshot-029.png)
 
 *Cache Sso Theme*
 
@@ -292,7 +292,7 @@ Api database delete restore configuration database security delete workspace bui
 
 Role team update authorization authorization endpoint token enable endpoint. Authentication domain delete label security sort pipeline update log header response attribute. Notification sidebar validate saml alert alert markdown create project. Restore test restrict limit deployment validate quota update restore navigation review quota update metadata version branding. User component connect automation user quota review sync api token action token update analytics.
 
-![Monitor Validate](../../assets/images/screenshot-007.png)
+![Monitor Validate](../../assets/Images/screenshot-007.png)
 
 *Sso Test Authentication*
 

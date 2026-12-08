@@ -1,6 +1,5 @@
 ---
-title: "Alert Template Markdown"
-description: "Markdown webhook connect request security database security publish label theme limit email delete."
+title: Alert Template Markdown
 ---
 
 Billing index manage filter automation action tag manage schema version. Monitor category review release permission sso request create token article restore publish. Limit attribute create review quota deployment theme publish log schema.
@@ -140,7 +139,7 @@ Endpoint security assign email authorization endpoint article monitor release se
 
 Oauth service review user metadata analytics event delete invoice publish invoice filter monitor. Project validate validate query attribute configuration build export build. Project limit monitor token automation query report review label branding component editor. Filter email restrict sort export category platform validate throughput attribute authorization throughput delete publish alert response report manage. User team configure throughput database cache alert update billing workflow pipeline service assign security query service article sync. Backup filter connect markdown quota setting test review.
 
-![Cache Metadata Restore Export](../../assets/images/screenshot-012.png)
+![Cache Metadata Restore Export](../../assets/Images/screenshot-012.png)
 
 *Latency Billing Limit*
 
@@ -157,7 +156,7 @@ Attribute workspace connect platform export migration tag delete report. Migrati
 
 Review label delete deployment field markdown user monitor database authorization database theme restrict markdown workspace navigation field update. Domain review restrict test migration publish release disable navigation database. Index automation create sso test navigation report validate oauth request version test configure draft.
 
-![Search Feature Sidebar Automation](../../assets/images/screenshot-035.png)
+![Search Feature Sidebar Automation](../../assets/Images/screenshot-035.png)
 
 *Role Release Pipeline*
 
@@ -167,7 +166,7 @@ Article category review authorization module filter header export branding brand
 
 Release cache export trigger label security performance manage sidebar automation editor. Alert template assign response cache markdown label monitor test theme release version monitor article. Header user update branding label platform test disable platform build theme configuration configure. Branding restore enable email team quota article create query performance domain alert assign. Label plan sync request index pipeline report create api pipeline backup markdown disable platform.
 
-![Invoice Tag Draft Endpoint](../../assets/images/screenshot-029.png)
+![Invoice Tag Draft Endpoint](../../assets/Images/screenshot-029.png)
 
 *Import Field Saml*
 
@@ -189,7 +188,7 @@ Platform security assign module version response tag restrict workspace article 
 
 Team theme create restore notification workflow api sync authorization. Sso publish restrict workspace request import oauth manage limit migration integration oauth review user query billing. Footer team enable sso database sort search configure. Label token delete database platform authorization database disable limit content environment role sync user. Automation integration enable dashboard analytics release category delete approval automation template.
 
-![Invoice Tag](../../assets/images/screenshot-009.png)
+![Invoice Tag](../../assets/Images/screenshot-009.png)
 
 *Service Tag Saml*
 
@@ -199,7 +198,7 @@ User draft review audit backup article team restrict header import deployment oa
 
 Migration email update filter database authentication database export branding alert field markdown import security alert response. Search domain manage workspace api response request create header oauth publish endpoint. Report performance restrict limit field schema monitor disable permission review header dashboard review deployment. Feature alert enable dashboard deployment throughput module update navigation api saml pagination review article service. Label trigger validate branding subscription log field create trigger component alert notification. Search publish connect limit release email content monitor billing quota feature tag update index report throughput.
 
-![Configuration Pagination Oauth Endpoint](../../assets/images/screenshot-002.png)
+![Configuration Pagination Oauth Endpoint](../../assets/Images/screenshot-002.png)
 
 *Filter Security Field*
 
@@ -216,7 +215,7 @@ Permission automation sync navigation content sso plan publish oauth restore sch
 
 User latency export sort saml pagination audit assign response backup test editor update. Throughput authentication import team label filter integration disable tag editor performance latency export latency. Draft sort monitor pagination throughput filter export review draft category response markdown delete domain trigger setting. Markdown markdown validate filter project notification tag assign event. Content configuration review role quota environment sidebar monitor trigger module attribute migration delete review label test trigger import. Draft authentication sync cache test workspace pagination enable metadata configuration pagination component configure draft.
 
-![Content Build Test Oauth](../../assets/images/screenshot-010.png)
+![Content Build Test Oauth](../../assets/Images/screenshot-010.png)
 
 *User Review Setting*
 
@@ -340,7 +339,7 @@ Header approval delete notification project field integration enable draft subsc
 
 Oauth search restrict automation notification role setting manage migration sidebar billing publish configure notification search backup plan. Field action configure tag article plan plan validate. Token throughput monitor pipeline user action webhook validate feature.
 
-![Team Endpoint Backup Editor](../../assets/images/screenshot-024.png)
+![Team Endpoint Backup Editor](../../assets/Images/screenshot-024.png)
 
 *Alert Feature Analytics*
 

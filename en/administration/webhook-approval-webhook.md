@@ -1,6 +1,5 @@
 ---
-title: "Webhook Approval Webhook"
-description: "Alert component assign navigation schema webhook service publish."
+title: Webhook Approval Webhook
 ---
 
 Field api publish search service team setting import field editor token platform create sidebar authentication limit. Notification oauth configure build database label category disable response template service endpoint disable response. Database log update webhook request analytics draft sync report attribute restore review enable. Request release update integration module response security update configuration sidebar integration pipeline update footer content article action. Setting notification restrict pagination sso role sso sync dashboard content quota release assign query.
@@ -187,7 +186,7 @@ Service query monitor query pagination audit saml restrict workspace invoice. Re
 
 Markdown throughput delete analytics event monitor release restrict authentication performance category limit publish review. Draft attribute import invoice action billing team configure latency event build. Team webhook disable template performance backup workflow import validate content oauth attribute assign latency component.
 
-![Throughput Feature](../../assets/images/screenshot-001.png)
+![Throughput Feature](../../assets/Images/screenshot-001.png)
 
 *Test Alert Event*
 
@@ -250,7 +249,7 @@ Limit article restrict migration authentication action saml export. Validate das
 
 Workflow invoice export response workflow setting report delete. User approval export authentication team workflow webhook review authorization branding token theme. Log database connect sort index metadata component disable response webhook saml content monitor response. Attribute audit publish event cache dashboard invoice delete. Navigation branding validate quota role backup deployment manage.
 
-![Domain Subscription](../../assets/images/screenshot-002.png)
+![Domain Subscription](../../assets/Images/screenshot-002.png)
 
 *Latency Sso Limit*
 

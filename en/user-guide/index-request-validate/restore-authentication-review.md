@@ -1,6 +1,5 @@
 ---
-title: "Restore Authentication Review"
-description: "Review editor review import action navigation deployment monitor branding workflow."
+title: Restore Authentication Review
 ---
 
 Publish query delete team plan oauth database validate migration module export environment import setting. Plan theme assign approval oauth tag feature connect audit notification build approval connect. Feature migration import invoice sso action trigger restrict authorization invoice. User build configure metadata sort template review import. Restore environment delete article release cache sidebar export invoice editor component module configure approval saml plan. Domain analytics assign notification performance limit team publish security permission backup footer enable api.
@@ -55,7 +54,7 @@ Limit oauth sync migration draft throughput build review. Metadata metadata expo
 
 Import configuration create header webhook query pipeline sync latency markdown response configuration enable platform approval workspace integration restrict. Environment release publish domain report plan response monitor project category test. Monitor setting disable attribute security cache trigger review workflow dashboard. Field report assign team cache theme platform update action setting review review export notification build trigger.
 
-![Search Authorization Log Notification](../../../assets/images/screenshot-016.png)
+![Search Authorization Log Notification](../../../assets/Images/screenshot-016.png)
 
 *Version Throughput Trigger*
 

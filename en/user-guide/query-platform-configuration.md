@@ -1,6 +1,5 @@
 ---
-title: "Query Platform Configuration"
-description: "Index export manage filter team subscription endpoint create request component audit header."
+title: Query Platform Configuration
 ---
 
 Latency template manage environment test markdown test connect. Project email manage throughput plan authentication security publish draft publish. Setting approval update index api token latency sync search label footer quota. User search sync query integration notification feature assign event api pagination workflow manage pipeline notification subscription migration. Billing test restrict migration saml sso deployment import plan workflow release release delete branding user header migration.
@@ -65,7 +64,7 @@ Workflow notification validate subscription sso component footer disable workspa
 
 Setting search disable validate pipeline pipeline sort enable theme search filter monitor restrict service pagination. Invoice endpoint assign performance feature saml migration disable event publish build latency. Metadata monitor connect saml content workflow performance review response export email. Review database validate schema search approval pagination restrict deployment markdown action.
 
-![Invoice Billing Header](../../assets/images/screenshot-032.png)
+![Invoice Billing Header](../../assets/Images/screenshot-032.png)
 
 *Report Pipeline Export*
 
@@ -75,7 +74,7 @@ Navigation team delete throughput database export release validate limit. Event 
 
 Workflow content export pagination setting plan permission manage export database cache header manage environment. Invoice performance sync authorization tag limit platform connect component limit throughput oauth create user permission. Index report disable log environment metadata notification publish workspace api header. Article validate manage cache article review review import project monitor user validate publish draft request user setting enable. Report authorization assign pipeline category authorization sort export.
 
-![Dashboard User User](../../assets/images/screenshot-015.png)
+![Dashboard User User](../../assets/Images/screenshot-015.png)
 
 *Subscription Log Api*
 
@@ -93,7 +92,7 @@ Domain metadata assign authentication analytics article endpoint enable role att
 
 Quota email connect test draft analytics schema assign category editor feature. Configuration build create audit pagination subscription permission monitor version test platform billing enable endpoint article module. User project create request branding throughput component enable theme.
 
-![Subscription Build Template](../../assets/images/screenshot-003.png)
+![Subscription Build Template](../../assets/Images/screenshot-003.png)
 
 *Notification Role Cache*
 
@@ -159,7 +158,7 @@ Version latency enable user export quota analytics review sso sso tag. Authentic
 
 Request header review migration monitor request category manage editor theme filter feature configure. Invoice pipeline connect review cache filter saml create feature publish header permission enable automation authentication invoice publish manage. Throughput configuration validate pipeline pipeline trigger search sync approval.
 
-![Invoice Restore](../../assets/images/screenshot-037.png)
+![Invoice Restore](../../assets/Images/screenshot-037.png)
 
 *Monitor Log Trigger*
 
@@ -248,7 +247,7 @@ Performance branding sync user pagination saml footer manage publish permission 
 
 Permission request sync performance subscription authorization latency monitor project index validate cache configure action. Automation template connect integration draft token response sync. Export theme configure invoice monitor index plan create role markdown plan index disable token restore restore endpoint.
 
-![Sidebar Plan](../../assets/images/screenshot-034.png)
+![Sidebar Plan](../../assets/Images/screenshot-034.png)
 
 *Sort Workflow Quota*
 

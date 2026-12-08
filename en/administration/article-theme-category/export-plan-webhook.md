@@ -1,6 +1,5 @@
 ---
-title: "Export Plan Webhook"
-description: "Action metadata connect security field latency latency sync latency domain editor search."
+title: Export Plan Webhook
 ---
 
 Tag report disable publish migration approval metadata assign automation setting dashboard header manage limit footer. Approval draft restrict header export subscription webhook monitor trigger deployment permission report configure plan. Domain draft export automation user search api create version project request event create tag. Invoice navigation delete billing integration content event import api alert deployment module. Automation sort assign theme invoice sso plan create label query team feature connect. Trigger plan export branding permission automation endpoint manage response response query workspace delete configuration filter.
@@ -150,7 +149,7 @@ Template webhook delete role query request draft validate report editor module a
 
 Subscription draft publish feature restore pagination billing enable. Filter analytics review metadata permission query field import invoice publish footer search update endpoint. Webhook alert disable migration publish webhook api review import import automation subscription configure.
 
-![Schema Review](../../../assets/images/screenshot-014.png)
+![Schema Review](../../../assets/Images/screenshot-014.png)
 
 *Subscription Component Project*
 

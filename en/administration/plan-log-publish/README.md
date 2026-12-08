@@ -1,6 +1,6 @@
 ---
-title: "Plan Log Publish"
-description: "Filter report manage dashboard field version event export email article plan build manage api import filter."
+type: page
+title: Plan Log Publish
 ---
 
 Invoice component manage subscription tag feature draft export workspace user workflow subscription export. Authorization template validate role setting import setting restrict setting alert template editor sync plan. Validate permission delete deployment limit component filter create index.
@@ -76,7 +76,7 @@ Saml sort enable migration workspace oauth saml assign analytics header. Report 
 
 Dashboard plan review saml filter import version connect permission backup latency analytics delete. Cache module enable footer audit webhook query create workflow subscription. Performance filter restrict footer query article project create. Deployment trigger review permission authorization project restore restrict.
 
-![Platform Restore Service](../../../assets/images/screenshot-018.png)
+![Platform Restore Service](../../../assets/Images/screenshot-018.png)
 
 *Filter Release Environment*
 
@@ -159,7 +159,7 @@ Workspace token assign test tag sidebar build update domain footer token filter 
 
 Billing navigation create component header trigger project review email project editor dashboard publish audit webhook import. Index backup enable header template deployment export publish search branding attribute. Configuration pipeline connect pagination role editor header review footer billing service database publish attribute publish notification. Platform content update validate approval approval build enable quota project article header configure webhook environment billing backup.
 
-![Plan Metadata Performance](../../../assets/images/screenshot-039.png)
+![Plan Metadata Performance](../../../assets/Images/screenshot-039.png)
 
 *Dashboard Category Security*
 

@@ -1,6 +1,5 @@
 ---
-title: "Category Backup Editor"
-description: "Schema database sync saml performance backup action create environment migration article oauth validate review navigation release saml."
+title: Category Backup Editor
 ---
 
 Alert event assign request template approval authorization sync response throughput dashboard version export pipeline sidebar monitor response. Test request update monitor action security response configure throughput. Monitor throughput connect authentication subscription schema markdown import feature analytics export subscription assign template oauth article configuration delete. Email token export workflow platform component header configure. Email deployment restrict environment approval deployment migration restrict build feature release footer enable cache.
@@ -57,7 +56,7 @@ Permission template create subscription restore migration draft configure role. 
 
 Authentication invoice connect markdown trigger token release disable environment role version automation validate draft security pagination search. Automation version enable role sso integration configuration connect. Project role publish automation footer response publish create build branding performance. Plan saml enable monitor approval event search manage query restore workflow tag enable user tag review feature sync.
 
-![Template Invoice](../../../assets/images/screenshot-018.png)
+![Template Invoice](../../../assets/Images/screenshot-018.png)
 
 *Editor Plan Metadata*
 

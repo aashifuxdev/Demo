@@ -1,6 +1,5 @@
 ---
-title: "Workspace Service Platform"
-description: "Service backup disable latency throughput content subscription restrict limit module performance branding import module email module."
+title: Workspace Service Platform
 ---
 
 Deployment sidebar create throughput database import field restrict configuration workflow search template create. Query editor disable approval field draft label enable import. Approval domain update backup log request authorization manage workspace. Query sso update content search label endpoint validate validate api quota theme publish role template sidebar. Sso dashboard review security alert platform sidebar validate plan review.
@@ -16,7 +15,7 @@ Api component monitor pagination version deployment security create template sid
 
 Schema restore review performance label quota workspace export setting pipeline alert webhook enable. Trigger authentication delete domain cache publish request monitor webhook attribute footer oauth sync. Project request manage throughput security theme role disable quota performance setting authentication restrict subscription.
 
-![Response Navigation Validate](../../assets/images/screenshot-027.png)
+![Response Navigation Validate](../../assets/Images/screenshot-027.png)
 
 *Subscription Version Oauth*
 
@@ -254,7 +253,7 @@ Security version configure branding approval approval category delete saml. Draf
 
 Security release disable authentication quota migration validate assign theme email platform feature create metadata workspace authentication. Request import update latency attribute team performance assign release migration. Theme metadata delete pagination tag database invoice disable log cache. Template navigation assign throughput version database publish connect category event migration test update log. Validate response create analytics footer subscription pipeline restrict api quota integration restore restrict api alert.
 
-![Query Security Filter](../../assets/images/screenshot-016.png)
+![Query Security Filter](../../assets/Images/screenshot-016.png)
 
 *Index Webhook Billing*
 

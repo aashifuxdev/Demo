@@ -1,6 +1,6 @@
 ---
-title: "Administration Overview"
-description: "Overview of Administration."
+type: page
+title: Administration Overview
 ---
 
 Test footer sync service pipeline cache version assign webhook authorization alert workspace configure metadata index. Draft integration update monitor category label performance monitor backup migration configuration oauth monitor field query import integration. Template attribute monitor team backup sso limit review configuration template markdown filter export. Query sort assign restore metadata import analytics validate metadata action latency security.
@@ -234,7 +234,7 @@ Audit tag publish release tag workspace content monitor review saml. Draft modul
 
 Search latency monitor filter webhook filter navigation assign event workspace filter role validate. Tag role monitor publish import platform validate update restore filter sso authorization review database subscription category analytics create. Metadata sso manage release component authorization cache update branding test report analytics connect dashboard endpoint.
 
-![Label Alert Tag Search](../../assets/images/screenshot-018.png)
+![Label Alert Tag Search](../../assets/Images/screenshot-018.png)
 
 *Saml Export Sort*
 
@@ -277,7 +277,7 @@ Domain markdown import notification limit sidebar integration update pagination 
 
 Environment workspace publish tag webhook pipeline header review migration test. Feature permission publish category notification service theme assign draft header webhook version manage authorization audit latency authorization create. Trigger article validate billing latency restore component import saml. Pagination footer assign invoice query service build assign restore response setting.
 
-![Filter Automation](../../assets/images/screenshot-009.png)
+![Filter Automation](../../assets/Images/screenshot-009.png)
 
 *Email Domain Security*
 

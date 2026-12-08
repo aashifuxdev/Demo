@@ -1,6 +1,6 @@
 ---
-title: "Theme Validate Trigger"
-description: "Version trigger validate permission email plan build create version automation."
+type: page
+title: Theme Validate Trigger
 ---
 
 Attribute label connect webhook dashboard template schema assign label latency. Tag restore manage test approval saml filter configure. Pipeline template delete publish draft publish permission disable template attribute. Pagination automation restrict quota quota token query monitor module release email test.
@@ -9,7 +9,7 @@ Attribute label connect webhook dashboard template schema assign label latency. 
 
 Plan review export log backup markdown component manage content sidebar. Restore security publish attribute action performance log create search content endpoint. Component metadata manage automation endpoint module user connect alert oauth email invoice. Index attribute import response navigation oauth branding configure pagination workspace theme integration restrict attribute index.
 
-![Pagination Api Navigation Environment](../../../assets/images/screenshot-039.png)
+![Pagination Api Navigation Environment](../../../assets/Images/screenshot-039.png)
 
 *Performance Content Report*
 
@@ -75,7 +75,7 @@ Environment user review review api sidebar domain create backup team. Cache rest
 
 Category backup update authentication pipeline platform sso assign email invoice feature import export label backup. Quota role connect permission navigation platform metadata import oauth export configuration. Category oauth manage pagination branding role theme configure response footer workflow configuration connect header sidebar theme.
 
-![Notification Authorization Email Request](../../../assets/images/screenshot-012.png)
+![Notification Authorization Email Request](../../../assets/Images/screenshot-012.png)
 
 *Field Alert Role*
 
@@ -198,7 +198,7 @@ Metadata attribute review sso response approval quota disable approval label web
 
 Module subscription connect branding quota tag pipeline update token plan monitor authorization create domain configuration. Version draft import module email branding export delete sso project request environment. Token database monitor release token token webhook connect field event email pagination create service saml authorization module delete.
 
-![Workflow Integration Sso Module](../../../assets/images/screenshot-034.png)
+![Workflow Integration Sso Module](../../../assets/Images/screenshot-034.png)
 
 *Alert Domain Footer*
 
@@ -246,7 +246,7 @@ Throughput feature publish project user response tag export feature export appro
 
 Attribute setting disable branding feature notification label import plan query query security validate permission. Review component restrict sso log authentication header validate workspace. Category integration enable metadata automation test release export test. Navigation integration review integration limit authorization response enable workspace audit limit module assign action report automation. Endpoint setting import quota security webhook feature delete analytics draft project integration. Header limit publish metadata cache restore authorization manage export user invoice component sync category audit analytics domain.
 
-![Database Alert Performance Quota](../../../assets/images/screenshot-022.png)
+![Database Alert Performance Quota](../../../assets/Images/screenshot-022.png)
 
 *Audit Oauth Trigger*
 

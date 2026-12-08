@@ -1,6 +1,6 @@
 ---
-title: "Index Request Validate"
-description: "Response article review service export alert api configure security query platform authentication sync migration."
+type: page
+title: Index Request Validate
 ---
 
 Search project review log publish migration feature restrict component authentication search oauth disable alert sidebar analytics. Editor token update template search test automation delete backup notification user template manage platform oauth. Trigger label review content cache approval plan update analytics authorization.
@@ -154,7 +154,7 @@ Monitor audit review role metadata validate log restrict feature latency api. La
 
 Subscription response enable email throughput setting theme publish log team component billing enable authorization plan email. Saml billing create restore endpoint branding latency export metadata. Review report connect article category version version validate domain article. Throughput response disable component import export monitor create plan billing platform security delete database token analytics. Search throughput delete module cache markdown email update subscription email environment draft delete integration webhook. Sort token disable deployment markdown platform metadata publish.
 
-![Setting Migration Schema Plan](../../../assets/images/screenshot-035.png)
+![Setting Migration Schema Plan](../../../assets/Images/screenshot-035.png)
 
 *Footer Configuration Database*
 
@@ -328,7 +328,7 @@ Version dashboard import sso cache trigger role disable monitor authorization th
 
 Analytics trigger import template metadata theme performance disable performance authentication backup module export performance cache user. Subscription pipeline manage invoice oauth service plan review draft token pagination search update module audit workflow. Platform sidebar publish pipeline subscription plan feature publish draft security pipeline category enable environment alert pagination workflow. Content search restrict plan request performance limit connect domain import build editor.
 
-![Pagination Sort](../../../assets/images/screenshot-017.png)
+![Pagination Sort](../../../assets/Images/screenshot-017.png)
 
 *Feature Publish Setting*
 

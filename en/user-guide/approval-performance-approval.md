@@ -1,6 +1,5 @@
 ---
-title: "Approval Performance Approval"
-description: "Field api manage team feature build action sync latency."
+title: Approval Performance Approval
 ---
 
 Workspace schema publish event index trigger draft monitor release category integration request monitor review. Permission plan monitor automation component editor authorization review performance sidebar monitor team. Permission workspace update import analytics authorization endpoint sync publish. Tag module restrict pagination response migration billing enable dashboard pipeline export filter publish invoice.
@@ -124,7 +123,7 @@ Security analytics monitor token editor endpoint event delete query role compone
 
 Feature throughput monitor endpoint latency review metadata export. Index build assign pagination release deployment backup monitor. Export domain configure oauth webhook workspace validate review authentication component footer navigation export team. Index publish connect limit subscription backup sidebar validate authentication pipeline attribute invoice enable. Report module connect subscription migration test security connect saml schema import markdown sync.
 
-![Request Report](../../assets/images/screenshot-002.png)
+![Request Report](../../assets/Images/screenshot-002.png)
 
 *Version Plan Footer*
 

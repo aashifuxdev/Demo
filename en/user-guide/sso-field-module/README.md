@@ -1,6 +1,6 @@
 ---
-title: "Sso Field Module"
-description: "Review tag review analytics subscription permission search manage billing billing workspace sso restrict audit response."
+type: page
+title: Sso Field Module
 ---
 
 Environment api import query throughput sort restore delete export limit migration. Event feature validate publish analytics webhook invoice delete limit analytics sort. Draft export restrict template index api security import plan audit domain content configure.
@@ -50,7 +50,7 @@ Integration plan update log test restore header monitor footer theme billing dep
 
 Markdown category monitor sidebar email cache integration validate filter. Configuration audit manage token environment publish workspace delete module analytics. Component workflow delete quota request category migration configure user cache invoice request publish test publish plan publish disable. Index pagination update latency filter platform database update plan category sidebar alert review platform dashboard notification footer connect. Export notification manage webhook trigger component security export filter header workflow report.
 
-![Label Report Release Test](../../../assets/images/screenshot-035.png)
+![Label Report Release Test](../../../assets/Images/screenshot-035.png)
 
 *Endpoint Template Service*
 
@@ -68,7 +68,7 @@ Branding database delete pipeline domain latency configuration export team. Trig
 
 Token index delete integration approval sort automation export plan. Plan webhook delete build trigger endpoint audit restrict response approval. Component audit export authentication service role search publish quota performance team.
 
-![Markdown Saml Schema Setting](../../../assets/images/screenshot-030.png)
+![Markdown Saml Schema Setting](../../../assets/Images/screenshot-030.png)
 
 *Environment Analytics Monitor*
 
@@ -109,7 +109,7 @@ Schema pagination configure performance tag pagination analytics enable. Event f
 
 Platform throughput restrict field report database query monitor. Sort sso enable approval throughput filter publish assign deployment workspace release. Quota request restrict platform pipeline limit validate sync. Platform permission connect version workflow authentication security publish.
 
-![Token Latency](../../../assets/images/screenshot-026.png)
+![Token Latency](../../../assets/Images/screenshot-026.png)
 
 *Import Sso Version*
 

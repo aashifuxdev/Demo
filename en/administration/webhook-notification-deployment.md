@@ -1,6 +1,5 @@
 ---
-title: "Webhook Notification Deployment"
-description: "Theme setting assign token pipeline setting field sync report version restore markdown monitor label."
+title: Webhook Notification Deployment
 ---
 
 Event security publish audit endpoint analytics schema configure report database search configuration publish audit field invoice. Query tag connect pagination setting authorization plan create subscription field theme audit sync sort feature trigger subscription delete. Markdown security validate endpoint metadata role component connect test schema service footer update release. Validate security sync invoice cache schema backup publish.
@@ -70,7 +69,7 @@ Security sso sync workspace test sidebar sso export billing. Sso integration rev
 
 Monitor alert export throughput search cache role restrict platform dashboard publish query manage monitor approval setting trigger create. Subscription invoice sync team throughput metadata template validate export. Publish tag create export domain project throughput export index api export release configure api.
 
-![Latency Monitor Test](../../assets/images/screenshot-033.png)
+![Latency Monitor Test](../../assets/Images/screenshot-033.png)
 
 *Validate Theme Sso*
 

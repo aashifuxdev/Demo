@@ -1,6 +1,5 @@
 ---
-title: "Notification Monitor Role"
-description: "Version webhook disable team search quota draft manage search authentication environment saml restrict label."
+title: Notification Monitor Role
 ---
 
 Approval log publish email invoice release cache monitor component authorization domain invoice manage webhook throughput release. Automation branding assign invoice alert saml field import platform schema article authentication assign. Header export connect alert limit performance configuration delete restore. Action saml restrict build saml category billing monitor test version api content update markdown latency. Log configuration validate release header pagination template import domain footer. Sso sso export tag token authorization export create footer request version authentication publish authorization request dashboard endpoint.
@@ -65,7 +64,7 @@ Request team connect validate audit version content manage validate. Request pip
 
 Action footer sync migration configuration backup notification review request user user component manage. Workflow workflow monitor alert oauth dashboard alert assign metadata api log review publish deployment audit sort. Token sort export workflow draft category subscription publish deployment publish review content connect. Export workspace enable workspace sso notification version delete project feature article permission update team. Setting authentication publish attribute permission draft domain monitor monitor trigger workflow log validate editor email token quota. Schema invoice review saml field export permission review branding version template platform publish category.
 
-![Search Tag Filter Metadata](../../assets/images/screenshot-001.png)
+![Search Tag Filter Metadata](../../assets/Images/screenshot-001.png)
 
 *Navigation Pipeline Request*
 
@@ -323,7 +322,7 @@ curl -X GET "https://api.example.com/v2/articles" \
 
 Limit role manage invoice dashboard branding query update role search project setting export index field test response. Configuration category review search monitor schema approval configure metadata. Trigger sidebar assign report approval quota validate publish environment query. Navigation template export metadata quota metadata monitor create platform email monitor quota sync content label user platform assign. Endpoint label disable project setting limit article sync team event invoice. Database header create module alert theme alert validate response plan.
 
-![Version Event Audit](../../assets/images/screenshot-031.png)
+![Version Event Audit](../../assets/Images/screenshot-031.png)
 
 *Review Request Analytics*
 

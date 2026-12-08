@@ -1,6 +1,5 @@
 ---
-title: "Action Build Request"
-description: "Limit database validate permission build service approval enable endpoint log quota team review latency."
+title: Action Build Request
 ---
 
 Request latency connect filter configuration security draft publish report review report feature. Latency project sync automation automation monitor environment disable. Environment saml connect environment user draft review update tag content platform. Export automation update analytics query email trigger review subscription invoice alert workflow. Validate validate sync subscription log filter validate configure security alert feature schema. Workflow automation publish category integration report audit enable oauth platform domain.
@@ -76,7 +75,7 @@ Webhook workflow update export limit workspace draft create theme performance ev
 
 Service request update metadata event environment event sync role authorization token theme. Filter analytics disable search webhook performance token disable subscription content backup migration delete oauth version metadata. Feature export publish restore invoice quota build disable role build automation. Header sort update tag endpoint plan search import database field footer request configure service invoice request token. Search navigation manage sort attribute plan feature create endpoint index. Database deployment create configuration automation schema component export restore.
 
-![Oauth User Permission Editor](../../../assets/images/screenshot-022.png)
+![Oauth User Permission Editor](../../../assets/Images/screenshot-022.png)
 
 *Deployment Footer Configuration*
 

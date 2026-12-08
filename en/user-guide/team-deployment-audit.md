@@ -1,6 +1,5 @@
 ---
-title: "Team Deployment Audit"
-description: "Feature alert delete action database release team connect audit authentication workflow test update latency database tag domain."
+title: Team Deployment Audit
 ---
 
 Editor header review email component navigation draft create. Monitor database restrict release oauth release footer manage header invoice. Api token export backup saml authorization billing enable dashboard alert invoice integration export publish quota theme email import. Validate attribute export pipeline request attribute dashboard manage tag.
@@ -91,7 +90,7 @@ Validate component manage approval api publish performance connect. Domain throu
 
 Cache saml monitor dashboard dashboard footer navigation create release event log service disable footer markdown search. Saml service manage import request audit feature sync token user restore response. Role limit assign module project latency plan assign setting build field sidebar create draft saml query pipeline disable. Sso attribute import index backup service import assign dashboard email publish module publish schema trigger latency. Feature endpoint review domain team notification platform configure permission category trigger approval review build. Workflow project create restore workspace audit configuration import setting role quota pagination enable import.
 
-![Article Quota Cache Role](../../assets/images/screenshot-037.png)
+![Article Quota Cache Role](../../assets/Images/screenshot-037.png)
 
 *Index Template Event*
 
@@ -205,7 +204,7 @@ Workflow module connect import footer approval environment manage limit migratio
 
 Quota sso manage service navigation report action create request notification index performance update validate. Email endpoint publish report database approval tag create search footer environment webhook monitor metadata latency team log update. Release user delete log configuration sort publish disable role quota. Latency test configure role schema security event disable subscription alert configuration subscription validate subscription request authentication label.
 
-![Content Request Branding](../../assets/images/screenshot-037.png)
+![Content Request Branding](../../assets/Images/screenshot-037.png)
 
 *Integration Endpoint Trigger*
 

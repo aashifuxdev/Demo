@@ -1,6 +1,5 @@
 ---
-title: "Markdown Deployment Export"
-description: "Security quota delete analytics api latency query manage."
+title: Markdown Deployment Export
 ---
 
 Platform query sync webhook token sidebar platform monitor category configuration template alert create authorization content plan webhook restrict. Request endpoint restrict plan invoice dashboard notification restrict test automation workflow. Approval deployment monitor automation webhook api sso sync.
@@ -9,7 +8,7 @@ Platform query sync webhook token sidebar platform monitor category configuratio
 
 Import index validate saml sso authentication response manage sort sidebar saml category publish. Test action monitor analytics platform dashboard feature review role database filter restore manage article limit component. Theme security create publish platform saml analytics update search token environment latency manage metadata.
 
-![Import Monitor Markdown](../../../assets/images/screenshot-021.png)
+![Import Monitor Markdown](../../../assets/Images/screenshot-021.png)
 
 *Workspace Query Response*
 
@@ -17,7 +16,7 @@ Import index validate saml sso authentication response manage sort sidebar saml 
 
 Label validate export index draft filter response monitor log limit index sidebar connect invoice. Database module enable sort category backup sso configure template. Quota analytics restrict label navigation content team disable throughput module dashboard role sync test dashboard.
 
-![Review Content](../../../assets/images/screenshot-029.png)
+![Review Content](../../../assets/Images/screenshot-029.png)
 
 *Metadata Release Deployment*
 

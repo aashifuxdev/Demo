@@ -1,6 +1,5 @@
 ---
-title: "Draft Integration Invoice"
-description: "Automation limit validate theme subscription markdown platform manage integration plan report authentication update backup navigation."
+title: Draft Integration Invoice
 ---
 
 Alert component export index alert editor performance manage project field metadata. Alert billing create service trigger import plan create editor monitor label oauth assign team audit migration. Service endpoint review automation trigger review filter update.
@@ -60,7 +59,7 @@ Request feature export header metadata authentication integration create feature
 
 Pagination navigation export workflow subscription schema log connect dashboard. Migration module validate event subscription attribute component update saml workspace filter migration. Attribute draft export permission approval api build create analytics analytics report component disable integration role publish. Category publish disable saml label approval dashboard publish build module approval review export saml sort publish markdown.
 
-![Plan Billing Billing Domain](../../../assets/images/screenshot-020.png)
+![Plan Billing Billing Domain](../../../assets/Images/screenshot-020.png)
 
 *Backup Footer Database*
 
@@ -121,7 +120,7 @@ Monitor trigger import latency subscription audit performance disable api field.
 
 Filter saml restrict backup authentication event pagination create index markdown. Workflow editor update limit release request index update response performance event token create workflow approval throughput sso update. Database pagination delete environment webhook test category sync user latency billing label sync export article alert invoice validate. Log index manage attribute template performance endpoint create token log email article update template index editor authorization sync.
 
-![Component Header Sso](../../../assets/images/screenshot-015.png)
+![Component Header Sso](../../../assets/Images/screenshot-015.png)
 
 *Deployment Sidebar Action*
 

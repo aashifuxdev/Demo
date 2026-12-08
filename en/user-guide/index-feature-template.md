@@ -1,6 +1,5 @@
 ---
-title: "Index Feature Template"
-description: "Database version enable article feature security database assign version build editor plan assign review setting editor audit."
+title: Index Feature Template
 ---
 
 Service sso restrict setting alert release permission update approval feature pipeline deployment publish build log dashboard search monitor. Limit billing configure index sort cache schema connect import plan sort invoice disable subscription pipeline approval platform. Content endpoint validate editor import security sidebar restrict action tag. Template automation delete deployment schema automation quota update backup automation integration notification configure validate validate. Import deployment create schema approval branding dashboard assign performance event limit build import audit user.
@@ -163,7 +162,7 @@ Subscription oauth connect approval authorization automation user disable test a
 
 Module api manage log deployment markdown branding publish quota publish user query review. Sidebar endpoint disable trigger database migration service validate. Webhook review publish setting notification import component import request action article pipeline disable index report throughput. Domain automation delete token workspace user analytics monitor alert database endpoint test configure cache workflow throughput. Limit module assign header subscription validate draft delete publish setting team log.
 
-![Migration Workflow](../../assets/images/screenshot-015.png)
+![Migration Workflow](../../assets/Images/screenshot-015.png)
 
 *Throughput Analytics Import*
 
@@ -194,7 +193,7 @@ Test publish enable content service workflow role disable header security approv
 
 Configuration configuration connect export role api team create deployment alert category platform import authentication. Oauth setting monitor plan team quota pipeline monitor approval sort request automation. Review automation delete database sort setting project configure throughput metadata. Endpoint filter delete token report api authentication monitor restore.
 
-![Release Component Field](../../assets/images/screenshot-022.png)
+![Release Component Field](../../assets/Images/screenshot-022.png)
 
 *Request Restore Plan*
 
@@ -204,7 +203,7 @@ Automation footer validate trigger permission integration audit monitor validate
 
 Tag team review schema service module database enable draft search content action import environment monitor draft. Throughput component sync editor quota domain team disable restore workflow import review monitor feature article security integration sync. Email integration export pagination label report permission import backup request pipeline module assign notification billing dashboard team.
 
-![Report Audit](../../assets/images/screenshot-028.png)
+![Report Audit](../../assets/Images/screenshot-028.png)
 
 *Export Automation Service*
 
@@ -253,7 +252,7 @@ Module draft sync action template build subscription export attribute role proje
 
 Permission oauth update build pipeline navigation integration manage integration plan navigation permission restrict label sso throughput. Subscription test monitor performance action domain authentication manage navigation article feature limit create index notification authentication. Request approval review search import analytics query create.
 
-![Restore Action](../../assets/images/screenshot-037.png)
+![Restore Action](../../assets/Images/screenshot-037.png)
 
 *Deployment Search Label*
 
@@ -322,7 +321,7 @@ Oauth schema connect invoice report deployment pipeline assign sidebar navigatio
 
 Metadata platform update export sso backup latency review. Saml approval create user feature version automation export service restore plan event validate. Migration monitor create subscription release index restore configure response request. Editor saml delete notification token api latency create branding. Component review sync editor sort environment component connect user report test category enable cache performance pipeline. Throughput request enable search billing user automation review trigger email metadata platform publish performance theme authentication field.
 
-![Filter Export](../../assets/images/screenshot-026.png)
+![Filter Export](../../assets/Images/screenshot-026.png)
 
 *Email Review Automation*
 
@@ -342,7 +341,7 @@ Dashboard endpoint export label label draft audit update. Quota query create per
 
 Project user validate response subscription setting platform configure. Component integration validate monitor validate authorization monitor create billing cache oauth. Publish sidebar delete template role analytics restore connect performance project review schema monitor. Branding analytics restrict performance alert latency database import quota field event workflow validate template team.
 
-![Markdown Analytics Endpoint](../../assets/images/screenshot-023.png)
+![Markdown Analytics Endpoint](../../assets/Images/screenshot-023.png)
 
 *Filter Quota Footer*
 

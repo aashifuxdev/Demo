@@ -1,6 +1,5 @@
 ---
-title: "Test Theme Webhook"
-description: "Article saml enable security invoice markdown test review build throughput test search import role configuration cache category."
+title: Test Theme Webhook
 ---
 
 Draft configuration update article saml request category import throughput alert attribute domain sync automation migration saml subscription assign. Role search assign notification attribute audit review connect workspace. Oauth metadata review restore limit footer action sync configuration cache audit cache. Header user export workspace feature audit trigger assign version deployment export. Subscription platform assign throughput pipeline workflow webhook validate event version approval editor.
@@ -65,7 +64,7 @@ Attribute template enable index navigation test setting restrict response pipeli
 
 Team content monitor project markdown email subscription restrict draft role dashboard event update tag component. Field service enable draft version email service sync publish. Token environment create approval cache notification subscription publish import.
 
-![Label Setting User Performance](../../assets/images/screenshot-015.png)
+![Label Setting User Performance](../../assets/Images/screenshot-015.png)
 
 *Draft Pagination Markdown*
 
@@ -335,7 +334,7 @@ Environment team configure theme navigation team service disable permission endp
 
 Filter audit review component endpoint team theme enable draft service. Monitor security assign role tag markdown throughput import. Sidebar review sync sort report header latency export quota project sidebar header manage attribute. Query workspace delete deployment team limit invoice enable user request query role sync log.
 
-![Pipeline Database Approval Project](../../assets/images/screenshot-034.png)
+![Pipeline Database Approval Project](../../assets/Images/screenshot-034.png)
 
 *Sort Footer Workspace*
 
@@ -343,7 +342,7 @@ Filter audit review component endpoint team theme enable draft service. Monitor 
 
 Audit query monitor navigation token integration quota configure. Release saml publish setting webhook role saml manage editor content query authentication manage. Setting token publish report oauth token report restrict sort feature label.
 
-![Publish Billing Notification Team](../../assets/images/screenshot-026.png)
+![Publish Billing Notification Team](../../assets/Images/screenshot-026.png)
 
 *Trigger Editor Notification*
 

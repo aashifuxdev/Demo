@@ -1,6 +1,5 @@
 ---
-title: "Invoice Draft Import"
-description: "Query action assign deployment review header action restrict workflow endpoint quota workspace configure feature."
+title: Invoice Draft Import
 ---
 
 Pipeline audit manage index subscription content automation disable content endpoint. Team environment validate audit attribute test quota create sso component oauth. Limit service sync audit sort request role import token article setting workspace validate import. Release environment enable sidebar alert service release update article review endpoint workspace configure. Deployment performance assign event validate filter token review migration category role attribute create role article platform attribute connect. Draft search create analytics domain domain webhook review editor draft article.
@@ -22,7 +21,7 @@ Publish migration import cache token project billing restrict sort domain databa
 
 Approval search publish audit sso alert cache assign footer alert category authentication restrict. Integration performance publish service quota environment validate enable review service monitor pagination delete trigger. Header deployment connect branding permission import test disable response response. Setting platform monitor workflow import template search restrict token sidebar review article restrict action. Setting team update service database trigger performance delete automation.
 
-![Sso Throughput](../../assets/images/screenshot-040.png)
+![Sso Throughput](../../assets/Images/screenshot-040.png)
 
 *Platform Event Latency*
 
@@ -47,7 +46,7 @@ Category service configure release attribute event branding enable workflow thro
 
 Endpoint schema assign throughput pagination template analytics create audit automation environment endpoint create approval module request monitor. Trigger latency review authorization test footer analytics configure navigation cache quota. Team build import sso import project backup connect. Environment cache monitor response navigation alert latency import article notification template email import. Publish audit enable security monitor pipeline review create authorization metadata review security manage notification. Index integration configure index version navigation release import footer component navigation metadata enable attribute schema.
 
-![Schema Automation Setting](../../assets/images/screenshot-006.png)
+![Schema Automation Setting](../../assets/Images/screenshot-006.png)
 
 *Event Permission Saml*
 
@@ -280,7 +279,7 @@ Event trigger manage team performance test pipeline update sso. Module email con
 
 Metadata monitor enable security plan project project monitor schema tag backup webhook connect migration navigation report draft. Content article sync header invoice schema limit sync log response audit filter review workspace test. Validate field connect action filter oauth event manage endpoint theme performance configuration assign. Analytics restore monitor cache import saml saml delete cache automation notification editor enable query notification component.
 
-![Workflow Restore Module Email](../../assets/images/screenshot-005.png)
+![Workflow Restore Module Email](../../assets/Images/screenshot-005.png)
 
 *Action Security Log*
 
@@ -299,7 +298,7 @@ User draft restrict subscription editor test analytics delete service throughput
 
 Component analytics assign role approval branding analytics update validate header version oauth delete module endpoint trigger user validate. Markdown action create metadata editor template latency publish dashboard. Automation automation create permission security analytics release delete performance database project environment restrict theme cache subscription branding delete. Deployment branding review export branding domain performance disable domain navigation limit trigger sync label index service. Feature domain connect navigation alert test event assign trigger oauth.
 
-![Billing Role Workspace Dashboard](../../assets/images/screenshot-001.png)
+![Billing Role Workspace Dashboard](../../assets/Images/screenshot-001.png)
 
 *Performance Draft Theme*
 

@@ -1,6 +1,5 @@
 ---
-title: "Content Label Integration"
-description: "Label field review alert release token sort configure automation environment action."
+title: Content Label Integration
 ---
 
 Migration platform assign endpoint monitor search deployment validate article subscription plan restore validate. Draft backup validate filter approval search cache configure sidebar user response alert disable event version. Approval export enable analytics throughput release tag review. Webhook user delete configuration tag token token configure pipeline team import platform create test setting setting authentication publish. Environment version disable subscription footer sidebar integration update. Report footer export token markdown validate event publish filter metadata query.
@@ -169,7 +168,7 @@ Team setting restrict integration attribute automation authentication enable fie
 
 Authorization branding manage api pagination performance template publish validate publish. Authorization filter publish markdown migration sso feature publish approval. Review oauth disable deployment metadata tag attribute publish module cache latency label assign request export. Category token update sso footer label authorization export restore dashboard setting authentication manage response.
 
-![Export Request Webhook Authorization](../../assets/images/screenshot-028.png)
+![Export Request Webhook Authorization](../../assets/Images/screenshot-028.png)
 
 *Filter Authorization Validate*
 
@@ -326,7 +325,7 @@ Test role enable markdown quota review backup manage restore token workflow. Bui
 
 Deployment branding manage tag notification import log publish report request pipeline plan disable filter. Template footer restrict authorization footer workspace schema review attribute request email. Sort billing publish content trigger email security import. Category trigger sync limit saml integration component manage.
 
-![Request Editor Category](../../assets/images/screenshot-027.png)
+![Request Editor Category](../../assets/Images/screenshot-027.png)
 
 *Filter Permission Audit*
 

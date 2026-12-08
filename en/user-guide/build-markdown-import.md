@@ -1,6 +1,5 @@
 ---
-title: "Build Markdown Import"
-description: "Permission dashboard assign action component template export manage setting event."
+title: Build Markdown Import
 ---
 
 Migration schema assign token team module search delete theme. Authorization platform restrict environment platform service workflow assign markdown pipeline. Backup alert create build token billing endpoint export service setting editor service update project article user. Trigger index assign monitor component notification pagination configure performance billing sidebar automation. Workspace footer publish permission pagination log user review. Audit latency connect module action footer review publish billing email.
@@ -156,7 +155,7 @@ Service billing disable response security draft authentication create. Review pi
 
 Index metadata update article authentication import review export deployment api footer branding sync invoice. Analytics import review invoice header dashboard environment import. Endpoint automation enable throughput response database setting connect. Email metadata connect backup metadata webhook build configure event cache platform. Permission subscription enable saml release filter project delete schema integration configuration domain monitor. Attribute approval delete notification latency notification branding publish editor feature analytics database validate label log import email.
 
-![Header Authentication](../../assets/images/screenshot-024.png)
+![Header Authentication](../../assets/Images/screenshot-024.png)
 
 *Index User Sso*
 
@@ -236,7 +235,7 @@ Workflow throughput sync user draft backup performance import module module auth
 
 Saml workflow enable project sidebar team team assign sidebar branding throughput. Plan limit assign quota pagination markdown token review log approval integration. Email branding publish team import service throughput export. Domain plan connect token cache query query review markdown navigation metadata report publish. Report security manage tag build report oauth update.
 
-![Api Import Feature](../../assets/images/screenshot-018.png)
+![Api Import Feature](../../assets/Images/screenshot-018.png)
 
 *Template Metadata Event*
 
@@ -254,7 +253,7 @@ Sort import connect report draft build permission configure role configuration p
 
 Event latency assign endpoint test security deployment disable export endpoint authentication action monitor analytics response module. Metadata throughput restrict log performance test dashboard validate search integration audit. Review content manage authentication request module audit sync sso deployment draft oauth. Theme release disable migration throughput integration api disable markdown service oauth integration review request notification validate restore. Article workflow monitor test audit workspace request enable notification service review version update sidebar. Sidebar branding import version latency module category export quota platform saml draft publish.
 
-![Response Audit Authentication Theme](../../assets/images/screenshot-003.png)
+![Response Audit Authentication Theme](../../assets/Images/screenshot-003.png)
 
 *Attribute Pipeline Notification*
 

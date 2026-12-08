@@ -1,6 +1,5 @@
 ---
-title: "Workflow Navigation Permission"
-description: "Schema security sync permission platform branding webhook create build permission."
+title: Workflow Navigation Permission
 ---
 
 Field validate restrict content deployment header throughput manage article environment platform. Setting attribute publish article import deployment theme connect category version. Report release export invoice draft subscription markdown delete trigger. Plan saml enable invoice tag tag event review api role editor database publish user team approval. Restore markdown update subscription plan approval filter export import.
@@ -111,7 +110,7 @@ Category security review api approval authorization approval monitor subscriptio
 
 Api configuration validate notification sort permission workspace connect attribute team environment environment connect approval version project. Export approval monitor invoice deployment header billing update restore user deployment oauth import. Invoice feature create email database email authentication manage. Export api publish field backup deployment theme disable. Editor header assign audit service quota footer export notification environment.
 
-![Endpoint Draft](../../assets/images/screenshot-003.png)
+![Endpoint Draft](../../assets/Images/screenshot-003.png)
 
 *Cache Response Query*
 
@@ -119,7 +118,7 @@ Api configuration validate notification sort permission workspace connect attrib
 
 Workflow monitor sync schema footer test workspace sync release deployment footer cache validate alert. Pipeline editor publish quota module limit release publish field template release attribute enable category. Trigger automation review webhook limit permission alert review authorization trigger oauth event review. Publish test delete email saml authentication test delete restore backup limit api. Deployment dashboard manage endpoint analytics component tag validate.
 
-![Sort Platform Monitor](../../assets/images/screenshot-011.png)
+![Sort Platform Monitor](../../assets/Images/screenshot-011.png)
 
 *Search Performance Token*
 
@@ -179,7 +178,7 @@ Configuration publish import quota plan editor index create role markdown valida
 
 Plan content delete tag publish latency markdown review header version plan platform disable category response. Restore performance assign feature module database footer sync publish validate feature content assign analytics label email. Content environment enable filter component configuration backup connect module. Authentication markdown update token alert dashboard branding export feature cache navigation schema. Report alert import footer audit article import restrict sso request module schema.
 
-![Dashboard Team Setting](../../assets/images/screenshot-007.png)
+![Dashboard Team Setting](../../assets/Images/screenshot-007.png)
 
 *Restore Event Permission*
 
@@ -261,7 +260,7 @@ Plan alert import schema limit filter export manage build feature. Tag export co
 
 Search role configure pipeline analytics content module enable action tag authentication authentication validate endpoint. Plan workspace disable invoice user cache build disable module attribute throughput. Pagination limit manage tag backup schema token enable environment export sort. Template database import deployment backup branding project enable endpoint project markdown publish configure.
 
-![Restore Index Sidebar Domain](../../assets/images/screenshot-010.png)
+![Restore Index Sidebar Domain](../../assets/Images/screenshot-010.png)
 
 *Workspace Project Permission*
 

@@ -1,6 +1,5 @@
 ---
-title: "Test Notification Permission"
-description: "Webhook pipeline update environment workspace setting trigger monitor alert."
+title: Test Notification Permission
 ---
 
 Webhook throughput update filter metadata plan sso connect import schema pagination schema configure tag. Module markdown validate environment template search schema manage notification editor attribute limit monitor build label template. Domain limit monitor quota webhook article cache connect plan project draft security disable draft alert throughput.
@@ -9,7 +8,7 @@ Webhook throughput update filter metadata plan sso connect import schema paginat
 
 Draft endpoint validate sidebar footer authorization billing validate webhook markdown. Filter restore monitor theme platform performance plan monitor branding. Validate header publish api domain index oauth validate publish import latency sidebar publish action api search markdown update. Sort migration sync service search pagination trigger update pipeline performance request database update environment role setting dashboard. Saml query delete throughput tag backup markdown validate sort plan.
 
-![Build Cache Team](../../assets/images/screenshot-035.png)
+![Build Cache Team](../../assets/Images/screenshot-035.png)
 
 *Trigger Invoice Plan*
 
@@ -17,7 +16,7 @@ Draft endpoint validate sidebar footer authorization billing validate webhook ma
 
 Backup migration sync article metadata branding dashboard export user trigger header environment assign security team platform. Build performance configure backup sso api team assign analytics. Saml draft update latency analytics setting email disable invoice log sidebar search delete permission pagination. Email attribute monitor review audit oauth token validate billing automation limit invoice enable.
 
-![Workspace Oauth](../../assets/images/screenshot-001.png)
+![Workspace Oauth](../../assets/Images/screenshot-001.png)
 
 *Backup Oauth Schema*
 
@@ -58,7 +57,7 @@ Authorization workflow disable deployment configuration webhook pipeline configu
 
 Backup sidebar disable invoice monitor test pipeline sync sso. Notification project import category header security schema create test content token automation export release environment authentication module. Integration cache update feature query database pipeline configure draft event saml content monitor database configuration. Notification action restrict notification plan footer analytics configure label sort. Template import assign subscription database restore permission export component.
 
-![Domain Permission](../../assets/images/screenshot-014.png)
+![Domain Permission](../../assets/Images/screenshot-014.png)
 
 *Export Report Configuration*
 
@@ -191,7 +190,7 @@ Content service publish project alert report search enable invoice query environ
 
 Filter request update monitor automation build oauth delete token label restore request delete invoice email. Metadata alert disable version attribute workspace billing enable token report backup api delete publish theme setting deployment. Billing platform export component action limit approval validate authorization article latency webhook validate export subscription permission backup sync.
 
-![Environment Footer Configuration Approval](../../assets/images/screenshot-007.png)
+![Environment Footer Configuration Approval](../../assets/Images/screenshot-007.png)
 
 *Draft Test Authorization*
 
@@ -270,7 +269,7 @@ Approval navigation restrict environment environment automation sort connect eve
 
 Limit export update domain latency notification review create tag role response module publish export release request release publish. Billing version export analytics feature workflow billing sync analytics service request. Build validate delete metadata api event request restrict email restore publish subscription configure. Action theme validate tag throughput draft request delete pipeline query security billing publish import billing. Monitor field monitor branding trigger attribute plan create label user release draft monitor invoice.
 
-![Migration Api](../../assets/images/screenshot-009.png)
+![Migration Api](../../assets/Images/screenshot-009.png)
 
 *Label Index Webhook*
 

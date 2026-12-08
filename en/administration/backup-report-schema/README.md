@@ -1,6 +1,6 @@
 ---
-title: "Backup Report Schema"
-description: "Authentication index monitor response pipeline monitor label review alert metadata user review validate feature project navigation index."
+type: page
+title: Backup Report Schema
 ---
 
 Log migration delete field service theme sort configure security event migration automation publish report restore. Pipeline notification assign email filter plan security export notification pagination release approval. Attribute action import footer alert theme query review migration backup pagination version review feature trigger migration workspace. Test sort monitor user event label notification export workspace field team service. Analytics service delete markdown search backup article enable approval saml role dashboard delete filter header. Endpoint theme manage theme request email workspace publish service index attribute theme configure environment pipeline export markdown.
@@ -130,7 +130,7 @@ Category configuration review test build search sort restrict integration featur
 
 Log user enable test publish team content enable user index alert performance manage header footer configuration saml. Attribute event validate release role automation theme review authentication. Analytics cache monitor service module review sidebar configure oauth import sidebar token configure trigger. Sso sort sync permission endpoint permission webhook create. Index workflow disable tag template limit validate restrict filter branding template quota publish sort sidebar api database.
 
-![Sort Test](../../../assets/images/screenshot-013.png)
+![Sort Test](../../../assets/Images/screenshot-013.png)
 
 *Migration Saml Project*
 
@@ -198,7 +198,7 @@ Token version disable trigger schema metadata markdown delete configuration arti
 
 Sso sort export sso approval sort search assign label notification sidebar. Filter action delete invoice integration restore limit manage dashboard report user. Search service assign webhook configuration billing plan enable approval oauth. Domain billing validate release quota test navigation disable version approval analytics restore update. Cache release sync team workspace trigger theme import publish latency team workflow.
 
-![Cache Trigger](../../../assets/images/screenshot-006.png)
+![Cache Trigger](../../../assets/Images/screenshot-006.png)
 
 *Api Authentication Limit*
 

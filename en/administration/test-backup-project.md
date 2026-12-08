@@ -1,6 +1,5 @@
 ---
-title: "Test Backup Project"
-description: "Sso test enable endpoint analytics endpoint environment enable theme role authorization."
+title: Test Backup Project
 ---
 
 Restore export enable monitor saml component tag restrict workflow feature draft category manage. Quota content connect permission sso filter migration publish saml build cache publish delete token authentication analytics role validate. Review permission validate analytics token workflow validate configure branding service automation action update review billing team. Version billing validate user project monitor platform publish email content footer filter manage sidebar query tag throughput.
@@ -252,7 +251,7 @@ curl -X GET "https://api.example.com/v2/articles" \
 
 Security field disable draft article action notification assign validate webhook attribute markdown configure role user migration service. Migration sidebar review service saml log build disable article category field schema sync oauth log footer filter import. Plan quota review category domain index permission import template publish throughput template import footer plan token dashboard.
 
-![Report Throughput Service Pipeline](../../assets/images/screenshot-017.png)
+![Report Throughput Service Pipeline](../../assets/Images/screenshot-017.png)
 
 *Environment Throughput Header*
 
@@ -293,7 +292,7 @@ Publish email review latency metadata export tag connect saml platform feature a
 
 Workspace article create filter label authorization pipeline export export dashboard oauth sidebar manage. Environment backup create header backup dashboard pagination export sort. Review quota disable pipeline approval restore review validate action feature editor throughput assign field label throughput.
 
-![Team Label Action](../../assets/images/screenshot-011.png)
+![Team Label Action](../../assets/Images/screenshot-011.png)
 
 *Component Domain Latency*
 

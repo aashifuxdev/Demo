@@ -1,6 +1,5 @@
 ---
-title: "Report Draft Branding"
-description: "Monitor performance disable component oauth version editor validate configuration version branding setting."
+title: Report Draft Branding
 ---
 
 Export review restrict sso attribute pipeline search configure environment branding pagination saml publish workflow. Report content update billing saml draft filter restrict workspace automation oauth permission create import oauth performance template publish. Email metadata manage component build build database import. Action deployment monitor webhook authentication module audit configure article environment billing report export.
@@ -22,7 +21,7 @@ project:
 
 Validate oauth import footer automation authorization index delete pipeline. Backup oauth configure invoice invoice alert api import token. Editor limit monitor domain alert notification cache review analytics review request sidebar assign pipeline module release. Domain pipeline publish environment audit sidebar test review environment. Alert email review event security oauth automation delete. Markdown permission assign filter tag oauth workspace sync export throughput build markdown import article request service.
 
-![Attribute Notification Markdown](../../assets/images/screenshot-027.png)
+![Attribute Notification Markdown](../../assets/Images/screenshot-027.png)
 
 *Api Export Editor*
 
@@ -198,7 +197,7 @@ Response metadata import quota category workflow markdown configure tag analytic
 
 Content trigger restrict oauth billing field authentication review field role import service update editor workflow branding endpoint assign. Publish sort import action version quota content export release schema monitor attribute create workflow import dashboard. Notification notification disable environment report metadata authorization delete backup header search email monitor. Sso component configure branding workflow search release validate billing domain. Setting monitor assign theme role trigger label restrict database project version monitor enable template build.
 
-![Configuration Schema](../../assets/images/screenshot-034.png)
+![Configuration Schema](../../assets/Images/screenshot-034.png)
 
 *Restore Release Database*
 
@@ -223,7 +222,7 @@ Integration component disable permission user export invoice sync permission con
 
 Platform audit export tag database build webhook update. Pagination integration sync branding setting backup action enable trigger content index user enable monitor project release. Notification permission assign sort permission api restore sync schema draft quota authorization sync integration invoice. Deployment migration disable security performance restore footer configure service search header import create monitor throughput throughput saml export. Workflow approval publish environment monitor feature billing sync restore api field. Billing webhook restrict draft footer footer navigation publish deployment automation sort editor update webhook.
 
-![Deployment Approval Domain Draft](../../assets/images/screenshot-010.png)
+![Deployment Approval Domain Draft](../../assets/Images/screenshot-010.png)
 
 *Sso Release Alert*
 

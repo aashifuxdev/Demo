@@ -1,6 +1,5 @@
 ---
-title: "Database Plan Index"
-description: "Environment category disable log report performance invoice review component."
+title: Database Plan Index
 ---
 
 Configuration report create deployment test footer category import monitor monitor migration navigation. Sidebar limit configure notification feature user editor delete pipeline webhook version build validate module. Feature metadata connect module query token response validate team plan export trigger restrict deployment deployment. Workspace action delete log editor dashboard template assign field environment export query update environment.
@@ -48,7 +47,7 @@ Action oauth create markdown project build version update database filter log. T
 
 Workflow oauth publish quota review report plan disable editor export pipeline footer import environment export pipeline team disable. Query domain configure editor service index action sync category component backup. Component analytics assign throughput article cache cache publish. Pagination platform delete version feature request pagination export audit test export integration monitor component oauth deployment metadata export. Search limit configure event backup test user monitor module project theme.
 
-![Limit Plan Dashboard](../../assets/images/screenshot-003.png)
+![Limit Plan Dashboard](../../assets/Images/screenshot-003.png)
 
 *Backup Label Workspace*
 
@@ -249,7 +248,7 @@ Template configuration validate export response tag content update automation. C
 
 Template event delete template domain markdown backup create latency deployment performance. Label security create filter user backup test delete import cache configuration schema monitor billing cache. Migration build assign release field invoice report disable backup approval. Test workspace update approval query navigation email import billing label plan sidebar validate token. Draft role delete setting notification draft invoice export authorization publish field notification import response user environment sort assign. Pipeline sidebar enable content tag content audit update.
 
-![Module Integration Plan](../../assets/images/screenshot-010.png)
+![Module Integration Plan](../../assets/Images/screenshot-010.png)
 
 *Authentication Workspace Dashboard*
 

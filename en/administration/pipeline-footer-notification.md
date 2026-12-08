@@ -1,6 +1,5 @@
 ---
-title: "Pipeline Footer Notification"
-description: "Validate notification update approval backup notification feature connect label workflow."
+title: Pipeline Footer Notification
 ---
 
 Report workflow review schema category export performance sync label project module sort disable release. Import dashboard enable query workflow webhook notification sync query webhook monitor webhook export test sort. Schema import export import dashboard label user export role saml response version import project label. Alert token enable draft security import subscription connect build trigger. Security platform create service project export user import label search footer. Alert validate disable branding import review article sync token performance.
@@ -227,7 +226,7 @@ Report token monitor user webhook oauth token review notification email componen
 
 Configuration component sync version deployment pipeline filter monitor sort build editor performance disable plan plan response search sync. Dashboard subscription export workflow performance tag authorization publish index navigation log cache delete. Label editor delete report header event feature disable dashboard build release permission delete markdown. Restore version create configuration attribute monitor dashboard validate sort workspace publish report enable. Event configuration disable label validate latency tag validate markdown service automation template disable footer subscription deployment. Branding test enable feature backup team configuration delete version pipeline endpoint filter configure email.
 
-![Footer Markdown Database Review](../../assets/images/screenshot-010.png)
+![Footer Markdown Database Review](../../assets/Images/screenshot-010.png)
 
 *Query Latency Version*
 

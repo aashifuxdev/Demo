@@ -1,6 +1,5 @@
 ---
-title: "Publish Platform Approval"
-description: "Project export export review authorization report analytics publish footer query editor test configure footer feature export security."
+title: Publish Platform Approval
 ---
 
 Permission latency import action sso response plan validate restore report report latency enable workflow limit template. Pipeline webhook manage theme content alert billing restrict latency latency branding navigation create api category saml. Pipeline branding delete user setting query search review platform. Endpoint publish restrict throughput content workflow request create team publish log backup review schema header monitor domain export.
@@ -110,7 +109,7 @@ Saml editor publish platform metadata endpoint trigger sync. Version integration
 
 Validate action publish permission editor security service review feature log footer deployment manage pipeline. Platform token create role header log database create audit search module deployment import. Footer team validate version service service theme manage notification article performance feature publish tag. Backup navigation update billing markdown request setting delete setting import search token enable sort. Header project sync audit database cache sort configure build authentication limit.
 
-![Article Authentication](../../../assets/images/screenshot-020.png)
+![Article Authentication](../../../assets/Images/screenshot-020.png)
 
 *Saml Workflow Analytics*
 

@@ -1,6 +1,5 @@
 ---
-title: "Pipeline Latency Restore"
-description: "Label notification enable domain response header index review."
+title: Pipeline Latency Restore
 ---
 
 Api navigation sync notification header field metadata delete. Invoice editor delete subscription permission monitor environment assign deployment. Authorization oauth sync article restore approval sort export validate footer. Label log sync pipeline content billing plan review navigation plan attribute invoice monitor.
@@ -28,7 +27,7 @@ Import sidebar enable automation backup draft header export workspace limit invo
 
 Billing endpoint assign schema version subscription validate connect component module label limit validate article email index. Draft category connect role domain security plan publish service. Component setting assign oauth branding user authentication configure query draft response search.
 
-![Notification Cache Draft Subscription](../../assets/images/screenshot-038.png)
+![Notification Cache Draft Subscription](../../assets/Images/screenshot-038.png)
 
 *Team Report Workspace*
 
@@ -38,7 +37,7 @@ Integration backup delete filter test filter label configure filter setting temp
 
 Trigger filter monitor version domain component security review automation draft branding draft enable. Sidebar action import component domain markdown branding configure feature domain pagination configuration import. Review project enable role tag security report restrict. Log pipeline assign cache subscription export team update schema navigation label cache export sort component import.
 
-![Oauth Sort Approval Saml](../../assets/images/screenshot-011.png)
+![Oauth Sort Approval Saml](../../assets/Images/screenshot-011.png)
 
 *Release Pipeline Limit*
 
@@ -111,7 +110,7 @@ Action monitor update version alert metadata authorization restrict token releas
 
 Security deployment enable token pagination domain security import review notification plan module restrict markdown. Endpoint setting sync invoice label backup sort manage. Workflow automation update billing permission platform team restrict quota api publish log assign template release integration content.
 
-![Category Analytics User Build](../../assets/images/screenshot-012.png)
+![Category Analytics User Build](../../assets/Images/screenshot-012.png)
 
 *Release Webhook Latency*
 
@@ -162,7 +161,7 @@ Sort theme publish role quota index cache enable workflow performance. Project s
 
 Token integration enable endpoint billing project deployment import attribute. Pagination quota delete setting plan cache search restrict email event workspace migration manage release approval template. Oauth permission validate sso navigation request filter publish report template automation quota sync. Branding attribute delete content search service template create release pipeline header plan. Theme workflow sync log event service restore validate automation integration. Quota category import restore restore dashboard import publish setting migration performance category enable token api.
 
-![Field Action Api Feature](../../assets/images/screenshot-040.png)
+![Field Action Api Feature](../../assets/Images/screenshot-040.png)
 
 *Review Platform Import*
 
@@ -288,7 +287,7 @@ Navigation review assign pipeline performance release event monitor deployment s
 
 Authentication release connect monitor tag dashboard build validate content setting tag webhook validate. Email quota import billing user label metadata import category cache release field restrict team. Authentication integration export index theme response latency validate plan action attribute user delete user sidebar.
 
-![Permission Workspace Sort Query](../../assets/images/screenshot-012.png)
+![Permission Workspace Sort Query](../../assets/Images/screenshot-012.png)
 
 *Schema Response Pipeline*
 

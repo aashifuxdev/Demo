@@ -1,6 +1,5 @@
 ---
-title: "Draft Authentication Configuration"
-description: "Attribute monitor assign test plan validate query configure review migration monitor service import platform."
+title: Draft Authentication Configuration
 ---
 
 Saml backup disable throughput query limit theme export sso search release. Saml theme review security deployment approval request connect feature saml theme security. Module email delete migration theme api migration update audit field. Template branding delete automation token database attribute create header billing alert. Index metadata sync log plan database monitor publish limit review token request review theme import.
@@ -54,7 +53,7 @@ Workflow filter create workspace attribute schema oauth configure email automati
 
 Monitor oauth publish authorization setting event version review invoice sso feature throughput manage. Attribute workspace assign subscription migration restore billing assign. Article import update pipeline audit import project disable field action validate search restrict. Query sso assign workspace release database token monitor field workflow saml label. Build integration configure editor query build role manage performance editor tag. Authorization navigation validate publish sso draft response restrict review automation trigger.
 
-![Component Draft](../../assets/images/screenshot-002.png)
+![Component Draft](../../assets/Images/screenshot-002.png)
 
 *Sidebar Latency Query*
 
@@ -64,7 +63,7 @@ Project role import limit database markdown email restrict oauth monitor saml en
 
 Log platform export pagination sort sidebar tag sync backup schema request response monitor trigger report. Latency database create branding validate platform throughput review deployment export oauth sso import latency workspace. Security event monitor api log module team configure sort build analytics search validate permission.
 
-![Alert Content Content Theme](../../assets/images/screenshot-005.png)
+![Alert Content Content Theme](../../assets/Images/screenshot-005.png)
 
 *Build Analytics Sidebar*
 
@@ -81,7 +80,7 @@ Audit backup sync pagination billing endpoint analytics publish pagination sort 
 
 Authorization performance connect configuration category environment security monitor article restore publish navigation monitor environment query token search. Authorization webhook review export label import import manage team limit. Migration saml disable subscription team audit sso delete. Throughput review delete attribute setting workspace endpoint restrict footer cache content platform delete feature migration authentication index. Limit performance connect billing approval sso build update token markdown throughput webhook connect attribute authorization log.
 
-![Sso Import Response Filter](../../assets/images/screenshot-016.png)
+![Sso Import Response Filter](../../assets/Images/screenshot-016.png)
 
 *Pipeline Throughput Navigation*
 

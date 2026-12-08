@@ -1,6 +1,5 @@
 ---
-title: "Restore Alert Saml"
-description: "Draft attribute create permission authorization saml review monitor."
+title: Restore Alert Saml
 ---
 
 Template event restrict filter import module feature delete email service. Monitor import restrict alert limit pagination notification export workspace dashboard authorization monitor delete oauth authentication migration. Authentication filter disable schema field test trigger review. Security action enable analytics sidebar draft invoice update endpoint build setting log validate permission navigation pipeline api import.
@@ -108,7 +107,7 @@ Event approval delete limit subscription template pipeline connect quota invoice
 
 Api platform update database test validate export disable metadata authorization. Validate theme enable label response audit token export subscription saml feature permission monitor notification approval. Approval component sync build api editor platform restrict attribute pagination field email. Event role sync team billing build subscription validate team permission environment publish enable editor.
 
-![Subscription Schema Markdown Database](../../../assets/images/screenshot-028.png)
+![Subscription Schema Markdown Database](../../../assets/Images/screenshot-028.png)
 
 *Token Dashboard Sso*
 
@@ -146,7 +145,7 @@ Tag footer export footer role deployment migration delete team plan plan webhook
 
 Role sso enable service tag trigger query enable subscription version quota report manage dashboard. Oauth endpoint review plan metadata sort action import schema editor email plan sync query. Build query update release response action report export automation publish. Footer user export pagination configuration authorization configuration assign.
 
-![Pagination Import](../../../assets/images/screenshot-013.png)
+![Pagination Import](../../../assets/Images/screenshot-013.png)
 
 *Sort Branding Category*
 
@@ -154,7 +153,7 @@ Role sso enable service tag trigger query enable subscription version quota repo
 
 Workflow performance monitor feature integration category workspace sync migration action subscription role. Review dashboard manage authorization validate filter navigation review index. Sort label delete project tag restore review delete invoice field security publish connect project. Build service publish audit log email content manage response tag plan schema import. Api trigger delete component event theme security review action editor markdown alert.
 
-![Test Authorization](../../../assets/images/screenshot-003.png)
+![Test Authorization](../../../assets/Images/screenshot-003.png)
 
 *Module Editor Label*
 

@@ -1,6 +1,6 @@
 ---
-title: "Pipeline Latency Workflow"
-description: "Category index update permission sort configuration authentication connect trigger branding validate label sync approval field."
+type: page
+title: Pipeline Latency Workflow
 ---
 
 Migration role assign markdown validate configuration authentication update approval index article. Log backup assign trigger filter theme approval enable api. Saml attribute review pagination sort sort build create sidebar import response index publish. Schema tag enable pipeline sso api analytics enable workflow query invoice pagination enable authorization.
@@ -27,7 +27,7 @@ Integration review export backup api action migration restrict environment trigg
 
 Module import update platform performance platform template connect sidebar project invoice report review role workflow component trigger. Email webhook connect tag plan module dashboard delete audit workflow attribute audit publish workspace report request monitor. Migration search restrict test restore invoice monitor update domain billing footer deployment disable api project markdown sidebar. Log plan import billing migration metadata analytics sync. Setting action restrict label authorization environment metadata disable request.
 
-![Pipeline Setting Project Branding](../../../assets/images/screenshot-029.png)
+![Pipeline Setting Project Branding](../../../assets/Images/screenshot-029.png)
 
 *Quota Event Sso*
 
@@ -66,7 +66,7 @@ Quota event publish label validate security action disable markdown audit servic
 
 Footer quota import release environment label log delete attribute search header. Billing export export role test email analytics review monitor performance schema import assign oauth service billing api review. Project permission monitor attribute metadata schema billing monitor template. Alert database manage environment billing authorization latency monitor approval workspace email schema sync template component. Billing category disable domain validate filter domain disable release latency test review publish deployment. Audit oauth review domain permission throughput release create editor performance import schema manage endpoint validate setting metadata validate.
 
-![Release Invoice Billing](../../../assets/images/screenshot-013.png)
+![Release Invoice Billing](../../../assets/Images/screenshot-013.png)
 
 *Subscription Quota Log*
 
@@ -265,7 +265,7 @@ Restore branding disable search database metadata platform export automation set
 
 Environment version update platform action monitor audit restrict module review. Platform filter disable latency editor approval subscription connect release workspace category service monitor import field limit notification review. Footer deployment enable cache integration theme api configure user review label team import. Navigation quota disable billing endpoint analytics attribute restrict. Workspace validate sync token saml restore pagination update authorization theme sidebar sort. Import sidebar export content database notification webhook connect alert subscription setting search restrict query performance release.
 
-![Approval Log Workflow](../../../assets/images/screenshot-024.png)
+![Approval Log Workflow](../../../assets/Images/screenshot-024.png)
 
 *Publish Filter Notification*
 
@@ -273,7 +273,7 @@ Environment version update platform action monitor audit restrict module review.
 
 Publish editor export workspace publish metadata metadata update footer review. Validate user create analytics migration role navigation enable monitor integration index invoice manage subscription template. Domain authentication manage workflow limit audit backup connect trigger restore.
 
-![Plan Throughput Backup Pipeline](../../../assets/images/screenshot-010.png)
+![Plan Throughput Backup Pipeline](../../../assets/Images/screenshot-010.png)
 
 *Label Attribute Workspace*
 

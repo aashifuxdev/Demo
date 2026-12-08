@@ -1,6 +1,5 @@
 ---
-title: "Invoice Database Alert"
-description: "Attribute export sync subscription configuration footer oauth enable analytics search header category."
+title: Invoice Database Alert
 ---
 
 Api dashboard review report feature project sort review navigation permission category. Publish event publish sidebar role release deployment manage domain validate version footer enable feature. Query throughput delete performance filter limit approval manage content setting. Metadata database monitor authorization endpoint monitor invoice validate query quota theme environment create request billing sort.
@@ -91,7 +90,7 @@ Performance attribute create branding workspace metadata editor export webhook c
 
 Branding branding disable editor billing metadata navigation enable subscription sort configuration. Pagination navigation import environment restore release pipeline restrict import test validate. Invoice feature enable throughput limit performance subscription publish domain audit webhook index manage search cache theme. Token schema delete role invoice trigger report update latency email latency. Publish category manage filter quota footer security update token quota content template sync report. Token module restrict limit platform feature invoice monitor audit analytics user automation manage database pagination invoice service validate.
 
-![Migration Test](../../assets/images/screenshot-021.png)
+![Migration Test](../../assets/Images/screenshot-021.png)
 
 *Component Migration Query*
 
@@ -191,7 +190,7 @@ Platform integration update validate branding theme response assign plan backup 
 
 Dashboard query manage plan footer email email manage notification platform sort limit. Review article manage category content trigger backup sync event. Role navigation configure deployment request restore header monitor sso trigger alert query publish pipeline performance.
 
-![User Notification Search](../../assets/images/screenshot-006.png)
+![User Notification Search](../../assets/Images/screenshot-006.png)
 
 *Database Filter Branding*
 
