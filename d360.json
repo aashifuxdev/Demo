@@ -365,6 +365,18 @@
               ],
               "path": "administration/quick-start/README.md"
             }
+          ],
+          "children": [
+            {
+              "paths": [
+                { "langs": ["en"], "path": "administration/quick-start/steps-to-quickstart-the-product.md" }
+              ]
+            },
+            {
+              "paths": [
+                { "langs": ["en"], "path": "administration/quick-start/learn-the-knowledge.md" }
+              ]
+            }
           ]
         },
         {
@@ -560,16 +572,6 @@
                   "path": "user-guide/index-request-validate/test-dashboard-label.md"
                 }
               ]
-            }
-          ]
-        },
-        {
-          "paths": [
-            {
-              "langs": [
-                "en"
-              ],
-              "path": "user-guide/label-import-latency.md"
             }
           ]
         },
@@ -776,6 +778,16 @@
                 "en"
               ],
               "path": "user-guide/workspace-service-platform.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/user-management.md"
             }
           ]
         }
