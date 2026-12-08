@@ -363,6 +363,16 @@
               "langs": [
                 "en"
               ],
+              "path": "administration/quick-start/README.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
               "path": "administration/webhook-approval-webhook.md"
             }
           ]
@@ -384,6 +394,16 @@
                 "en"
               ],
               "path": "administration/workflow-navigation-permission.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/introduction.md"
             }
           ]
         }
