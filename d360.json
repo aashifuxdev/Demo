@@ -1,0 +1,765 @@
+{
+  "serializerVersion": 1,
+  "languages": [
+    {
+      "code": "en",
+      "default": true
+    }
+  ],
+  "nodes": [
+    {
+      "paths": [
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "administration/README.md"
+        }
+      ],
+      "children": [
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/alert-template-markdown.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/article-theme-category/README.md"
+            }
+          ],
+          "children": [
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "administration/article-theme-category/export-plan-webhook.md"
+                }
+              ]
+            },
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "administration/article-theme-category/pipeline-cache-request.md"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/backup-report-schema/README.md"
+            }
+          ],
+          "children": [
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "administration/backup-report-schema/action-build-request.md"
+                }
+              ]
+            },
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "administration/backup-report-schema/webhook-configuration-content.md"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/category-navigation-pipeline.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/editor-export-notification.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/editor-performance-oauth.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/environment-search-user.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/event-automation-build.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/invoice-database-alert.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/invoice-draft-import.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/manage-workspace-roles.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/notification-monitor-role.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/pipeline-footer-notification.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/pipeline-latency-restore.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/pipeline-latency-workflow/README.md"
+            }
+          ],
+          "children": [
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "administration/pipeline-latency-workflow/database-deployment-configuration.md"
+                }
+              ]
+            },
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "administration/pipeline-latency-workflow/draft-integration-invoice.md"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/plan-log-publish/README.md"
+            }
+          ],
+          "children": [
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "administration/plan-log-publish/module-monitor-permission.md"
+                }
+              ]
+            },
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "administration/plan-log-publish/platform-database-billing.md"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/report-draft-branding.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/review-limit-notification.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/saml-quota-billing.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/setting-authentication-workflow.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/template-module-export.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/test-backup-project.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/theme-validate-trigger/README.md"
+            }
+          ],
+          "children": [
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "administration/theme-validate-trigger/publish-platform-approval.md"
+                }
+              ]
+            },
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "administration/theme-validate-trigger/report-user-user.md"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/webhook-approval-webhook.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/webhook-notification-deployment.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/workflow-navigation-permission.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "paths": [
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "user-guide/README.md"
+        }
+      ],
+      "children": [
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/api-search-trigger/README.md"
+            }
+          ],
+          "children": [
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "user-guide/api-search-trigger/backup-project-pagination.md"
+                }
+              ]
+            },
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "user-guide/api-search-trigger/markdown-deployment-export.md"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/approval-performance-approval.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/build-markdown-import.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/build-pipeline-webhook.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/content-label-integration.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/database-plan-index.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/draft-authentication-configuration.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/export-email-quota.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/index-feature-template.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/index-request-validate/README.md"
+            }
+          ],
+          "children": [
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "user-guide/index-request-validate/restore-authentication-review.md"
+                }
+              ]
+            },
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "user-guide/index-request-validate/test-dashboard-label.md"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/label-import-latency.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/monitor-test-navigation.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/pagination-label-feature.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/query-platform-configuration.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/review-team-test/README.md"
+            }
+          ],
+          "children": [
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "user-guide/review-team-test/audit-database-field.md"
+                }
+              ]
+            },
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "user-guide/review-team-test/audit-domain-action.md"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/security-configuration-alert/README.md"
+            }
+          ],
+          "children": [
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "user-guide/security-configuration-alert/field-feature-endpoint.md"
+                }
+              ]
+            },
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "user-guide/security-configuration-alert/label-query-pipeline.md"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/sidebar-platform-markdown.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/sso-domain-security.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/sso-field-module/README.md"
+            }
+          ],
+          "children": [
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "user-guide/sso-field-module/category-backup-editor.md"
+                }
+              ]
+            },
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "user-guide/sso-field-module/restore-alert-saml.md"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/team-deployment-audit.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/team-invoice-subscription.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/test-notification-permission.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/test-theme-webhook.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/trigger-configuration-setting.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/workspace-service-platform.md"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
